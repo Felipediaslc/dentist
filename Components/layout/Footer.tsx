@@ -1,18 +1,25 @@
+
 import Link from "next/link";
 
 const navigation = [
-  { label: "Início", href: "#inicio" },
-  { label: "Sobre", href: "#sobre" },
-  { label: "Tratamentos", href: "#tratamentos" },
- 
-  { label: "Agendamento", href: "#agendamentos" },
+  { label: "Início", href: "/#inicio" },
+  { label: "Sobre", href: "/#about" },
+  { label: "Tratamentos", href: "/#tratamentos" },
+  { label: "Agendamento", href: "/#agendamentos" },
 ];
 
 function InstagramIcon() {
   return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-      strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"
-      aria-hidden="true" className="size-5">
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.8"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+      className="size-5"
+    >
       <rect x="3" y="3" width="18" height="18" rx="5" />
       <circle cx="12" cy="12" r="4" />
       <circle cx="18" cy="6" r="1" fill="currentColor" />
@@ -22,8 +29,12 @@ function InstagramIcon() {
 
 function FacebookIcon() {
   return (
-    <svg viewBox="0 0 24 24" fill="currentColor"
-      aria-hidden="true" className="size-5">
+    <svg
+      viewBox="0 0 24 24"
+      fill="currentColor"
+      aria-hidden="true"
+      className="size-5"
+    >
       <path d="M13.5 21v-8h2.7l.4-3.1h-3.1V7.9c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.2v2.3H7.7v3.1h2.7v8h3.1Z" />
     </svg>
   );
@@ -31,8 +42,12 @@ function FacebookIcon() {
 
 function YoutubeIcon() {
   return (
-    <svg viewBox="0 0 24 24" fill="currentColor"
-      aria-hidden="true" className="size-5">
+    <svg
+      viewBox="0 0 24 24"
+      fill="currentColor"
+      aria-hidden="true"
+      className="size-5"
+    >
       <path d="M23 7.1a3 3 0 0 0-2.1-2.2C19 4.4 12 4.4 12 4.4s-7 0-8.9.5A3 3 0 0 0 1 7.1 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.9 3 3 0 0 0 2.1 2.2c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.2 31 31 0 0 0 .5-4.9 31 31 0 0 0-.5-4.9ZM9.5 15.6V8.4l6.2 3.6-6.2 3.6Z" />
     </svg>
   );
@@ -40,9 +55,16 @@ function YoutubeIcon() {
 
 function ArrowIcon() {
   return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-      strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"
-      aria-hidden="true" className="size-4 shrink-0">
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.8"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+      className="size-4 shrink-0"
+    >
       <path d="M5 12h14M12 5l7 7-7 7" />
     </svg>
   );
@@ -51,22 +73,23 @@ function ArrowIcon() {
 export default function Footer() {
   return (
     <footer className="relative overflow-hidden bg-[#080b0e] text-white">
-   
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -right-40 -top-40 size-[520px] rounded-full border border-[#08bde5]/15"
       />
+
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -right-28 -top-28 size-[360px] rounded-full border border-[#08bde5]/20"
       />
 
       <div className="relative mx-auto grid w-full max-w-[1800px] grid-cols-2 gap-x-6 gap-y-12 px-5 pt-28 pb-14 sm:gap-12 sm:px-8 sm:py-16 lg:grid-cols-[1.2fr_0.65fr_1.35fr] lg:gap-12 lg:px-[5%] lg:py-20">
-
-       
         <div className="col-span-2 lg:col-span-1">
-          <Link href="#inicio" aria-label="Idea Odont - Início"
-            className="inline-block text-[34px] font-light tracking-[-0.06em] sm:text-[40px]">
+          <Link
+            href="/#inicio"
+            aria-label="Idea Odont - Início"
+            className="inline-block text-[34px] font-light tracking-[-0.06em] sm:text-[40px]"
+          >
             Idea<span className="text-[#08bde5]">Odont</span>
             <sup className="ml-1 text-[11px] font-semibold">®</sup>
           </Link>
@@ -77,7 +100,7 @@ export default function Footer() {
             com cuidado em cada detalhe.
           </p>
 
-          {/* Redes sociais: substituir os hrefs pelos perfis reais */}
+          {/* Substituir pelos perfis reais quando disponíveis */}
           <div className="mt-7 flex gap-3">
             {[
               { label: "Instagram", icon: <InstagramIcon /> },
@@ -96,11 +119,11 @@ export default function Footer() {
           </div>
         </div>
 
-       
         <div>
           <h3 className="text-lg font-semibold sm:text-xl">
             Navegação
           </h3>
+
           <span className="mt-3 block h-[3px] w-16 rounded-full bg-[#08bde5]" />
 
           <nav aria-label="Navegação do rodapé" className="mt-6">
@@ -119,16 +142,16 @@ export default function Footer() {
           </nav>
         </div>
 
-       
         <div id="contato">
           <h3 className="text-lg font-semibold sm:text-xl">
             Contato
           </h3>
+
           <span className="mt-3 block h-[3px] w-16 rounded-full bg-[#08bde5]" />
 
           <div className="mt-6 space-y-5 text-[15px] text-white/70">
             <Link
-              href="#agendamentos"
+              href="/#agendamentos"
               className="flex items-center gap-3 transition-colors hover:text-[#08bde5] sm:gap-4"
             >
               <ArrowIcon />
@@ -143,7 +166,6 @@ export default function Footer() {
         </div>
       </div>
 
-      
       <div className="relative border-t border-white/15">
         <div className="mx-auto flex w-full max-w-[1800px] flex-col gap-4 px-5 py-6 text-[13px] text-white/55 sm:px-8 lg:flex-row lg:items-center lg:justify-between lg:px-[5%]">
           <p>
@@ -152,7 +174,9 @@ export default function Footer() {
 
           <p>
             Desenvolvido por{" "}
-            <span className="font-medium text-[#08bde5]">DiasCode</span>
+            <span className="font-medium text-[#08bde5]">
+              DiasCode
+            </span>
           </p>
         </div>
       </div>

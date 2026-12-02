@@ -22,7 +22,7 @@ function ArrowIcon() {
 export default function Agendamento() {
   return (
     <section
-      id="agendamento"
+     data-nav-section="agendamentos"
       data-header-theme="dark"
       aria-labelledby="agendamento-title"
       className="relative isolate flex min-h-[750px] min-[375px]:min-h-[860px] w-full flex-col overflow-hidden rounded-[32px] bg-[#171717] sm:min-h-[620px] lg:min-h-[min(100svh,900px)] lg:rounded-[48px] min-[1700px]:min-h-[57vw]!"
@@ -65,7 +65,8 @@ export default function Agendamento() {
 
           <Link
             href="#contato"
-            className="group mt-6 inline-flex min-h-11 items-center justify-center gap-2.5 rounded-full bg-white px-5 text-[13px] font-semibold text-[#171717] transition-all duration-300 hover:bg-[#08c2e6] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white sm:text-sm lg:mt-[clamp(12px,3vh,28px)] lg:min-h-[clamp(38px,6.6vh,52px)] lg:px-6 lg:text-[clamp(13px,2.1vh,15px)] min-[1700px]:mt-[1.8vw]! min-[1700px]:min-h-[3.4vw]! min-[1700px]:gap-[0.65vw]! min-[1700px]:px-[1.56vw]! min-[1700px]:text-[0.98vw]!"
+
+            className="group motion-reduce:transition-none mt-6 inline-flex min-h-11 items-center justify-center gap-2.5 rounded-full bg-white px-5 text-[13px] font-semibold text-[#171717] transition-all duration-300 hover:bg-[#08c2e6] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white sm:text-sm lg:mt-[clamp(12px,3vh,28px)] lg:min-h-[clamp(38px,6.6vh,52px)] lg:px-6 lg:text-[clamp(13px,2.1vh,15px)] min-[1700px]:mt-[1.8vw]! min-[1700px]:min-h-[3.4vw]! min-[1700px]:gap-[0.65vw]! min-[1700px]:px-[1.56vw]! min-[1700px]:text-[0.98vw]!"
           >
             Agendar Consulta
             <ArrowIcon />

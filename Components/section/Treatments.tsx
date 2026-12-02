@@ -1,7 +1,6 @@
 import Image from "next/image";
+import Link from "next/link";
 import type { SVGProps } from "react";
-
-/* ----------------------------- Ícones SVG ----------------------------- */
 
 type IconProps = SVGProps<SVGSVGElement>;
 
@@ -53,8 +52,6 @@ function ShieldCheckIcon(props: IconProps) {
   );
 }
 
-
-
 const treatments = [
   {
     title: "Prevenção e Check-up",
@@ -62,6 +59,7 @@ const treatments = [
       "Avaliação detalhada e cuidados que ajudam a prevenir problemas e preservar sua saúde bucal.",
     image: "/images/tratamento-prevencao.jpg",
     alt: "Instrumentais odontológicos sobre uma bandeja",
+    href: "/tratamentos/prevencao-e-check-up",
     icon: ShieldCheckIcon,
   },
   {
@@ -70,6 +68,7 @@ const treatments = [
       "Realce a beleza do seu sorriso com naturalidade.",
     image: "/images/tratamento-estetica.jpg",
     alt: "Sorriso com dentes claros e alinhados",
+    href: "/tratamentos/odontologia-estetica",
     icon: ToothIcon,
   },
   {
@@ -78,23 +77,23 @@ const treatments = [
       "Recupere a função e a estética do seu sorriso com segurança e naturalidade.",
     image: "/images/tratamento-implantes.jpg",
     alt: "Modelo de implante dentário com coroa",
+    href: "/tratamentos/implantes-dentarios",
     icon: ImplantIcon,
   },
   {
     title: "Ortodontia",
     description:
       "Alinhe seu sorriso com discrição e conforto.",
-    image: "/images/tratamento-ortodontia.jpg",
+    image: "/images/linhador-dental.png",
     alt: "Alinhador transparente segurado entre os dedos",
+    href: "/tratamentos/ortodontia",
     icon: BracesIcon,
   },
 ];
 
-
-
 export default function TratamentosPage() {
   return (
-    <main
+    <section
       id="tratamentos"
       data-header-theme="light"
       className="overflow-x-clip bg-gradient-to-b from-white via-[#f6f9fc] to-white text-[#0c1f33]"
@@ -110,13 +109,13 @@ export default function TratamentosPage() {
             <span className="h-0.5 w-10 bg-[#0a6fa8]" />
           </p>
 
-          <h1
+          <h2
             id="tratamentos-title"
             className="font-heading mt-5 text-3xl font-semibold tracking-tight sm:text-4xl lg:text-5xl"
           >
             Nossos{" "}
             <span className="text-[#12b5e5]">Tratamentos</span>
-          </h1>
+          </h2>
 
           <p className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-[#4a5d70] sm:text-base">
             Oferecemos cuidados odontológicos modernos e personalizados,
@@ -129,37 +128,56 @@ export default function TratamentosPage() {
             const Icon = treatment.icon;
 
             return (
-              <li key={treatment.title}>
-                <article className="group flex h-full flex-col overflow-hidden rounded-3xl bg-white shadow-[0_8px_30px_-10px_rgba(12,31,51,0.18)] ring-1 ring-[#0c1f33]/5 transition duration-300 hover:-translate-y-1 hover:shadow-[0_16px_40px_-12px_rgba(12,31,51,0.28)] motion-reduce:transition-none motion-reduce:hover:translate-y-0">
-                  <div className="relative h-44 w-full overflow-hidden">
-                    <Image
-                      src={treatment.image}
-                      alt={treatment.alt}
-                      fill
-                      sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
-                      className="object-cover transition duration-500 group-hover:scale-105 motion-reduce:transition-none motion-reduce:group-hover:scale-100"
-                    />
-                  </div>
+              <li key={treatment.title} className="group/card">
+                <Link
+                  href={treatment.href}
+                  className="block h-full rounded-3xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#12b5e5]"
+                >
+                  <article
+                    className="
+                      flex h-full flex-col overflow-hidden rounded-3xl
+                      bg-white
+                      shadow-[0_8px_30px_-10px_rgba(12,31,51,0.18)]
+                      ring-1 ring-[#0c1f33]/5
+                      transition-[transform,box-shadow] duration-300 ease-out
+                      group-hover/card:-translate-y-2
+                      group-hover/card:shadow-[0_18px_40px_-12px_rgba(12,31,51,0.30)]
+                    "
+                  >
+                    <div className="relative h-44 w-full overflow-hidden">
+                      <Image
+                        src={treatment.image}
+                        alt={treatment.alt}
+                        fill
+                        sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
+                        className="
+                          object-cover
+                          transition-transform duration-500 ease-out
+                          group-hover/card:scale-110
+                        "
+                      />
+                    </div>
 
-                  <div className="relative -mt-4 flex flex-1 flex-col rounded-t-3xl bg-white px-5 pb-6 pt-6">
-                    <span className="text-[#12b5e5]">
-                      <Icon className="size-9" />
-                    </span>
+                    <div className="relative -mt-4 flex flex-1 flex-col rounded-t-3xl bg-white px-5 pb-6 pt-6">
+                      <span className="text-[#12b5e5]">
+                        <Icon className="size-9" />
+                      </span>
 
-                    <h2 className="font-heading mt-4 text-lg font-semibold">
-                      {treatment.title}
-                    </h2>
+                      <h2 className="font-heading mt-4 text-lg font-semibold">
+                        {treatment.title}
+                      </h2>
 
-                    <p className="mt-2 text-sm leading-relaxed text-[#4a5d70]">
-                      {treatment.description}
-                    </p>
-                  </div>
-                </article>
+                      <p className="mt-2 text-sm leading-relaxed text-[#4a5d70]">
+                        {treatment.description}
+                      </p>
+                    </div>
+                  </article>
+                </Link>
               </li>
             );
           })}
         </ul>
       </section>
-    </main>
+    </section>
   );
 }

@@ -22,7 +22,7 @@ function ToothMark() {
 
 export default function Hero() {
   return (
-    <section id="inicio" data-header-theme="dark"
+    <section data-nav-section="inicio" data-header-theme="dark"
       aria-labelledby="hero-title"
       className="relative isolate h-[calc(100svh-16px)] min-h-[560px] max-h-[960px] overflow-hidden rounded-[24px] bg-[#17201f] sm:h-[calc(100svh-32px)] sm:min-h-[680px] sm:rounded-[36px] lg:rounded-[40px] 2xl:h-[calc(100svh-1px)]  min-[1700px]:h-[57vw]! min-[1700px]:max-h-none!"
     >

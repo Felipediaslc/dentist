@@ -4,11 +4,11 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 
 const navigation = [
-  { label: "Início", href: "#inicio", target: "inicio" },
-  { label: "Sobre", href: "#about", target: "about" },
-  { label: "Tratamentos", href: "#tratamentos", target: "tratamentos" },
+  { label: "Início", href: "/#inicio", target: "inicio" },
+  { label: "Sobre", href: "/#about", target: "about" },
+  { label: "Tratamentos", href: "/#tratamentos", target: "tratamentos" },
  
-  { label: "Agendamento", href: "#agendamentos", target: "agendamentos" },
+  { label: "Agendamento", href: "/#agendamentos", target: "agendamentos" },
 ];
 
 export default function Header() {
