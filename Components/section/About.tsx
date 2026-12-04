@@ -228,7 +228,7 @@ export default function About() {
           <div className="absolute inset-y-0 right-0 -z-20 w-full lg:w-[52%] lg:[clip-path:ellipse(100%_150%_at_100%_50%)] lg:[-webkit-mask-image:linear-gradient(90deg,transparent_0%,#000_22%)] lg:[mask-image:linear-gradient(90deg,transparent_0%,#000_22%)]">
             <Image
               src="/images/recepcao.png"
-              alt="Recepção moderna da IdeaOdont"
+              alt="Recepção moderna da Maria Fernanda Odontologia"
               fill
               preload
               sizes="(max-width: 1024px) 100vw, 52vw"
@@ -262,7 +262,7 @@ export default function About() {
               </h2>
 
               <p className="mt-5 max-w-[430px] text-[15px] leading-[1.55] text-white/85 sm:text-[16px] lg:max-w-[clamp(360px,34vw,653px)] lg:text-[clamp(16px,1.08vw,21px)] min-[1700px]:mt-[1.563vw]!">
-                Na Idea Odont, acreditamos que um sorriso saudável vai muito
+                Na Maria Fernanda Odontologia, acreditamos que um sorriso saudável vai muito
                 além da estética. É sobre autoestima, bem&#8209;estar e
                 qualidade de vida.
               </p>
