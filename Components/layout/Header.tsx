@@ -227,7 +227,6 @@ export default function Header() {
             <span className="hidden sm:inline">Agendar consulta</span>
             <span className="sm:hidden">Agendar</span>
           </Link>
-
           <button
             ref={menuButtonRef}
             type="button"
