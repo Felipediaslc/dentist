@@ -29,7 +29,7 @@ export default function Hero() {
         className="absolute inset-0 -z-10 bg-[linear-gradient(180deg,rgba(10,18,17,0.7)_0%,rgba(10,18,17,0.6)_55%,rgba(10,18,17,0.15)_100%)] sm:hidden"
       />
 
-      <div className="relative z-10 mx-auto flex min-h-full w-full max-w-[1600px] items-stretch px-6 pt-24  min-[360px]:pt-48! pb-10 sm:px-12 sm:pt-32 sm:pb-12 lg:pt-[min(20svh,192px)] lg:pb-[min(9svh,86px)] xl:px-24 min-[1700px]:max-w-none! min-[1700px]:px-[6.25vw]! min-[1700px]:pt-[20svh]! min-[1700px]:pb-[9svh]!">
+      <div className="relative z-10 mx-auto flex min-h-full w-full max-w-[1600px] items-stretch px-6 pt-24  min-[360px]:pt-44! pb-10 sm:px-12 sm:pt-32 sm:pb-12 lg:pt-[min(20svh,192px)] lg:pb-[min(9svh,86px)] xl:px-24 min-[1700px]:max-w-none! min-[1700px]:px-[6.25vw]! min-[1700px]:pt-[20svh]! min-[1700px]:pb-[9svh]!">
         <div className="flex w-full max-w-[720px] flex-col max-sm:items-center max-sm:justify-start max-sm:text-center min-[1700px]:max-w-[39vw]!">
           <div className="max-sm:w-full">
             <p className="mb-6 font-heading text-[13px] max-[360px]:text-[11px] max-[360px]:tracking-[0.14em] font-semibold uppercase tracking-[0.2em] text-white [text-shadow:0_1px_12px_rgba(0,0,0,0.5)] sm:mb-8 sm:text-xs sm:tracking-[0.22em] lg:text-sm min-[1700px]:mb-[2.2vw]! min-[1700px]:text-[0.911vw]!">
