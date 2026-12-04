@@ -8,7 +8,7 @@ export default function Hero() {
       data-nav-section="inicio"
       data-header-theme="dark"
       aria-labelledby="hero-title"
-      className="relative isolate flex min-h-[max(560px,min(calc(100svh_-_16px),960px))] overflow-hidden rounded-[24px] bg-[#17201f] sm:min-h-[max(680px,min(calc(100svh_-_32px),960px))] sm:rounded-[36px] lg:rounded-[40px] 2xl:h-[calc(100svh-1px)] 2xl:max-h-[960px] min-[1700px]:h-[57vw]! min-[1700px]:max-h-none!"
+      className="relative isolate flex min-h-[max(560px,min(calc(100svh_-_16px),960px))] min-[360px]:min-h-[max(800px,min(calc(100svh_-_16px),960px))] overflow-hidden rounded-[24px] bg-[#17201f] sm:min-h-[max(680px,min(calc(100svh_-_32px),960px))] sm:rounded-[36px] lg:rounded-[40px] 2xl:h-[calc(100svh-1px)] 2xl:max-h-[960px] min-[1700px]:h-[57vw]! min-[1700px]:max-h-none!"
     >
       <Image
         src="/images/hero-nanda.png"
