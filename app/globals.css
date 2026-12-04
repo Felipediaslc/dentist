@@ -3,15 +3,50 @@
 @theme inline {
   --font-sans: var(--font-inter), Arial, Helvetica, sans-serif;
   --font-heading: var(--font-jakarta), var(--font-inter), Arial, sans-serif;
+
+  /* Identidade Maria Fernanda Sá */
+  --color-brand-green: var(--brand-green);
+  --color-brand-green-dark: var(--brand-green-dark);
+  --color-brand-green-light: var(--brand-green-light);
+  --color-brand-green-soft: var(--brand-green-soft);
+  --color-brand-green-deep: var(--brand-green-deep);
+
+  /* Ciano institucional preservado */
+  --color-brand-teal: var(--brand-teal);
 }
 
 :root {
   --header-offset: 0px;
+
+  /* Marca Maria Fernanda Sá */
+  --brand-green: #029F91;
+  --brand-green-dark: #045E57;
+  --brand-green-light: #38B9A9;
+  --brand-green-soft: #E8F5F2;
+  --brand-green-deep: #062F2D;
+
+  /* Ciano original da Idea Odont */
+  --brand-teal: #08BDAA;
+
+  /* Fundos e textos */
+  --background: #FFFFFF;
+  --foreground: #17201F;
+
+  --surface-dark: #080B0E;
+  --surface-green: #062B29;
+
+  --text-primary: #17201F;
+  --text-secondary: #52616A;
+  --text-muted: #71817F;
+
+  --border-light: #D5E3E0;
+  --border-dark: rgba(255, 255, 255, 0.15);
+
   scroll-padding-top: var(--header-offset);
 }
 
 [id] {
-  scroll-margin-top: 0;
+  scroll-margin-top: var(--header-offset);
 }
 
 body {
@@ -19,10 +54,6 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-sans);
-}
-
-[id] {
-  scroll-margin-top: var(--header-offset);
 }
 
 :focus-visible {

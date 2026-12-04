@@ -4,7 +4,7 @@ function Line({ className = "" }: { className?: string }) {
   return (
     <span
       aria-hidden="true"
-      className={`inline-block h-[2px] w-[34px] shrink-0 bg-[#00b8f1] min-[1700px]:h-[0.13vw]! min-[1700px]:w-[2.214vw]! ${className}`}
+      className={`inline-block h-[2px] w-[34px] shrink-0 bg-brand-teal min-[1700px]:h-[0.13vw]! min-[1700px]:w-[2.214vw]! ${className}`}
     />
   );
 }
@@ -227,7 +227,7 @@ export default function About() {
         >
           <div className="absolute inset-y-0 right-0 -z-20 w-full lg:w-[52%] lg:[clip-path:ellipse(100%_150%_at_100%_50%)] lg:[-webkit-mask-image:linear-gradient(90deg,transparent_0%,#000_22%)] lg:[mask-image:linear-gradient(90deg,transparent_0%,#000_22%)]">
             <Image
-              src="/images/about-reception.jpg"
+              src="/images/recepcao.png"
               alt="Recepção moderna da IdeaOdont"
               fill
               preload
@@ -241,7 +241,7 @@ export default function About() {
 
           <div
             aria-hidden="true"
-            className="absolute inset-y-0 left-[34%] -z-10 hidden w-[34%] rounded-r-[100%] border-r border-white/10 lg:block"
+            className="absolute inset-y-0 left-[34%] -z-10 hidden w-[34%] rounded-r-[100%] border-r border-[#FFFFFF]/10 lg:block"
           />
 
           <div className="flex min-h-[460px] items-center px-6 pt-28 pb-14 sm:px-10 sm:pt-32 sm:pb-16 lg:min-h-[clamp(460px,36vw,690px)] lg:px-[6.3%] lg:py-0">
@@ -256,9 +256,9 @@ export default function About() {
               <h2 className="text-[32px] font-semibold leading-[1.08] tracking-[-0.045em] min-[400px]:text-[36px] sm:text-[44px] lg:text-[clamp(36px,3.5vw,67px)]">
                 Cuidando do seu sorriso
                 <br className="hidden sm:block" /> com{" "}
-                <span className="text-[#08b8ef]">ciência, empatia</span>
+                <span className="text-brand-teal">ciência, empatia</span>
                 <br className="hidden sm:block" /> e propósito
-                <span className="text-[#08b8ef]">.</span>
+                <span className="text-brand-teal">.</span>
               </h2>
 
               <p className="mt-5 max-w-[430px] text-[15px] leading-[1.55] text-white/85 sm:text-[16px] lg:max-w-[clamp(360px,34vw,653px)] lg:text-[clamp(16px,1.08vw,21px)] min-[1700px]:mt-[1.563vw]!">
@@ -271,11 +271,11 @@ export default function About() {
                 href="#nossa-essencia"
                 className="
                 mt-6 inline-flex min-h-11 items-center gap-4 rounded-full
-                border border-[#00b8f1] px-6 text-[14px] font-medium
-               transition-colors hover:bg-[#00b8f1]/10
+                border border-brand-teal px-6 text-[14px] font-medium
+               transition-colors hover:bg-brand-teal /10
                focus-visible:rounded-full
                  focus-visible:outline-2 focus-visible:outline-offset-4
-             focus-visible:outline-[#00b8f1]
+             focus-visible:outline-brand-teal
                lg:min-h-[clamp(44px,3vw,58px)]
                lg:px-[clamp(24px,1.6vw,31px)]
                lg:text-[clamp(14px,0.95vw,18px)]
@@ -284,7 +284,7 @@ export default function About() {
                  "
               >
                 Conheça nossa clínica
-                <ArrowIcon className="h-4 w-4 text-[#00b8f1] min-[1700px]:size-[1.042vw]!" />
+                <ArrowIcon className="h-4 w-4 text-brand-teal min-[1700px]:size-[1.042vw]!" />
               </a>
             </div>
           </div>
@@ -302,11 +302,11 @@ export default function About() {
           <div className="relative mx-auto w-full max-w-[520px] lg:ml-0 min-[1700px]:max-w-[33.85vw]!">
             <div
               aria-hidden="true"
-              className="absolute -left-10 top-[17%] hidden h-[48%] w-14 rounded-tl-[20px] border-l border-t border-[#00b8f1] sm:block min-[1700px]:-left-[2.604vw]! min-[1700px]:w-[3.646vw]! min-[1700px]:rounded-tl-[1.302vw]!"
+              className="absolute -left-10 top-[17%] hidden h-[48%] w-14 rounded-tl-[20px] border-l border-t border-brand-teal sm:block min-[1700px]:-left-[2.604vw]! min-[1700px]:w-[3.646vw]! min-[1700px]:rounded-tl-[1.302vw]!"
             />
             <div
               aria-hidden="true"
-              className="absolute -bottom-5 left-[28%] hidden h-8 w-[26%] rounded-b-[18px] border-x border-b border-[#00b8f1] sm:block min-[1700px]:-bottom-[1.302vw]! min-[1700px]:h-[2.083vw]! min-[1700px]:rounded-b-[1.172vw]!"
+              className="absolute -bottom-5 left-[28%] hidden h-8 w-[26%] rounded-b-[18px] border-x border-b border-brand-teal sm:block min-[1700px]:-bottom-[1.302vw]! min-[1700px]:h-[2.083vw]! min-[1700px]:rounded-b-[1.172vw]!"
             />
 
             <div className="relative aspect-[1.35/1] overflow-hidden rounded-[22px] shadow-sm min-[1700px]:rounded-[1.432vw]!">
@@ -330,7 +330,7 @@ export default function About() {
 
             <h2 className="max-w-[620px] text-[28px] font-semibold leading-[1.12] tracking-[-0.04em] min-[400px]:text-[32px] sm:text-[38px] lg:text-[clamp(30px,2.9vw,44px)] min-[1700px]:max-w-[40.36vw]! min-[1700px]:text-[2.865vw]!">
               Mais que um consultório, <br className="hidden sm:block" />
-              um <span className="text-[#08afe4]">parceiro</span> da sua saúde.
+              um <span className="text-brand-teal">parceiro</span> da sua saúde.
             </h2>
 
             <p className="mt-3 max-w-[490px] text-[15px] leading-[1.55] text-[#17232d] sm:text-[16px] min-[1700px]:mt-[0.781vw]! min-[1700px]:max-w-[31.9vw]! min-[1700px]:text-[1.042vw]!">
@@ -340,7 +340,7 @@ export default function About() {
             </p>
 
             <div className="mt-6 grid grid-cols-2 gap-y-5 sm:grid-cols-4 sm:gap-0 min-[1700px]:mt-[1.563vw]!">
-              <div className="flex flex-col items-center px-2 text-center text-[#00aef0] min-[1700px]:px-[0.521vw]!">
+              <div className="flex flex-col items-center px-2 text-center text-brand-teal min-[1700px]:px-[0.521vw]!">
                 <ToothIcon className="h-10 w-10 min-[1700px]:size-[2.604vw]!" />
                 <span className="mt-2 text-[14px] leading-[1.2] text-[#101820] min-[1700px]:mt-[0.521vw]! min-[1700px]:text-[0.911vw]!">
                   Atendimento
@@ -349,7 +349,7 @@ export default function About() {
                 </span>
               </div>
 
-              <div className="flex flex-col items-center border-[#00b8f1] px-2 text-center text-[#00aef0] sm:border-l min-[1700px]:px-[0.521vw]!">
+              <div className="flex flex-col items-center border-brand-teal px-2 text-center text-brand-teal sm:border-l min-[1700px]:px-[0.521vw]!">
                 <ShieldIcon />
                 <span className="mt-2 text-[14px] leading-[1.2] text-[#101820] min-[1700px]:mt-[0.521vw]! min-[1700px]:text-[0.911vw]!">
                   Segurança
@@ -357,7 +357,7 @@ export default function About() {
                 </span>
               </div>
 
-              <div className="flex flex-col items-center border-[#00b8f1] px-2 text-center text-[#00aef0] sm:border-l min-[1700px]:px-[0.521vw]!">
+              <div className="flex flex-col items-center border-brand-teal px-2 text-center text-brand-teal sm:border-l min-[1700px]:px-[0.521vw]!">
                 <DiamondIcon />
                 <span className="mt-2 text-[14px] leading-[1.2] text-[#101820] min-[1700px]:mt-[0.521vw]! min-[1700px]:text-[0.911vw]!">
                   Tecnologia
@@ -366,7 +366,7 @@ export default function About() {
                 </span>
               </div>
 
-              <div className="flex flex-col items-center border-[#00b8f1] px-2 text-center text-[#00aef0] sm:border-l min-[1700px]:px-[0.521vw]!">
+              <div className="flex flex-col items-center border-brand-teal px-2 text-center text-brand-teal sm:border-l min-[1700px]:px-[0.521vw]!">
                 <TeamIcon />
                 <span className="mt-2 text-[14px] leading-[1.2] text-[#101820] min-[1700px]:mt-[0.521vw]! min-[1700px]:text-[0.911vw]!">
                   Equipe
@@ -393,7 +393,7 @@ export default function About() {
 
                 <h2 className="max-w-[400px] text-[28px] font-semibold leading-[1.12] tracking-[-0.035em] min-[400px]:text-[30px] sm:text-[34px] min-[1700px]:max-w-[26.04vw]! min-[1700px]:text-[2.214vw]!">
                   Princípios que guiam <br className="hidden sm:block" />
-                  cada <span className="text-[#08b8ef]">atendimento.</span>
+                  cada <span className="text-brand-teal">atendimento.</span>
                 </h2>
               </div>
 
@@ -401,7 +401,7 @@ export default function About() {
                 {values.map(({ title, detail, Icon }, i) => (
                   <div
                     key={title}
-                    className={`flex min-h-[88px] flex-col items-center justify-center border-[#00b8f1]/50 px-1 text-center text-[#08b8ef] sm:min-h-[96px] min-[1700px]:min-h-[6.25vw]! min-[1700px]:px-[0.26vw]! ${
+                    className={`flex min-h-[88px] flex-col items-center justify-center border-brand-teal/50 px-1 text-center text-brand-teal sm:min-h-[96px] min-[1700px]:min-h-[6.25vw]! min-[1700px]:px-[0.26vw]! ${
                       i > 0 ? "sm:border-l" : ""
                     }`}
                   >

@@ -105,7 +105,7 @@ export default function TratamentosPage() {
         <div className="mb-10 text-center sm:mb-12">
           <p className="flex items-center justify-center gap-4 text-xs font-medium uppercase tracking-[0.25em] text-[#0c1f33]">
             <span className="h-0.5 w-10 bg-[#0a6fa8]" />
-            Idea Odont
+            Idea 
             <span className="h-0.5 w-10 bg-[#0a6fa8]" />
           </p>
 

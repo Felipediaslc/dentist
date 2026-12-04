@@ -1,13 +1,13 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 
 const navigation = [
   { label: "Início", href: "/#inicio", target: "inicio" },
   { label: "Sobre", href: "/#about", target: "about" },
   { label: "Tratamentos", href: "/#tratamentos", target: "tratamentos" },
- 
   { label: "Agendamento", href: "/#agendamentos", target: "agendamentos" },
 ];
 
@@ -15,7 +15,6 @@ export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [activeSection, setActiveSection] = useState("inicio");
   const [lightBackground, setLightBackground] = useState(false);
-  const [scrolled, setScrolled] = useState(false);
 
   const menuButtonRef = useRef<HTMLButtonElement>(null);
   const pendingSectionRef = useRef<string | null>(null);
@@ -29,7 +28,6 @@ export default function Header() {
       const availableSections = navigation
         .map((item) => {
           const element = document.getElementById(item.target);
-
           if (!element) return null;
 
           return {
@@ -76,14 +74,6 @@ export default function Header() {
           availableSections[availableSections.length - 1].target
         );
       }
-
-      const hero = document.getElementById("inicio");
-      const header = document.querySelector("header");
-      const headerBottom = header?.getBoundingClientRect().bottom ?? 90;
-
-      setScrolled(
-        !hero || hero.getBoundingClientRect().bottom <= headerBottom
-      );
 
       const themeElements = Array.from(
         document.querySelectorAll<HTMLElement>("[data-header-theme]")
@@ -162,37 +152,31 @@ export default function Header() {
     setMenuOpen(false);
   }
 
-  const textColor = lightBackground ? "text-[#17201f]" : "text-white";
-
   const mutedColor = lightBackground
     ? "text-[#17201f]/75"
-    : "text-white/85";
+    : "text-[#FFFFFF]/85";
 
   const glassStyle = lightBackground
     ? "border-transparent bg-[#FFFFFF]/75 shadow-[0_8px_32px_rgba(0,0,0,0.08)]"
     : "border-transparent bg-[#FFFFFF]/[0.16] shadow-[0_8px_32px_rgba(0,0,0,0.10)]";
-
-  const logoGlassStyle = lightBackground
-    ? "border-transparent bg-white/65 shadow-[0_8px_32px_rgba(0,0,0,0.08)]"
-    : "border-transparent bg-transparent shadow-[0_8px_32px_rgba(0,0,0,0.16)]";
 
   return (
     <header className="fixed inset-x-0 top-0 z-50 px-5 pt-5 sm:px-8 sm:pt-7 lg:px-12">
       <div className="relative mx-auto flex w-full max-w-[1600px] items-center justify-between gap-3">
         <Link
           href="/"
-          aria-label="Idea Odont — página inicial"
+          aria-label="Maria Fernanda Sá — página inicial"
           onClick={closeMenu}
-          className={`relative z-10 shrink-0 rounded-full border font-heading text-[1.5rem] font-medium tracking-[-0.04em] transition-all duration-300 hover:opacity-80 motion-reduce:transition-none sm:text-[1.8rem] ${
-            scrolled && activeSection !== "services"
-              ? `-mx-3 -my-2 px-3 py-2 backdrop-blur-2xl ${logoGlassStyle}`
-              : "border-transparent bg-transparent px-0 py-0 shadow-none backdrop-blur-0"
-          } ${textColor}`}
+          className="relative z-10 flex shrink-0 items-center transition-opacity duration-300 hover:opacity-90 motion-reduce:transition-none"
         >
-          Idea<span className="font-normal text-[#08bde5]">Odont</span>
-          <span className="ml-0.5 inline-block align-top text-[1.1rem] font-medium leading-none tracking-normal">
-            ®
-          </span>
+          <Image
+            src="/images/logo_Horizontal.png"
+            alt=""
+            width={420}
+            height={120}
+            priority
+            className="h-auto w-[160px] object-contain sm:w-[210px] lg:w-[260px]"
+          />
         </Link>
 
         <nav
@@ -208,9 +192,9 @@ export default function Header() {
                 href={item.href}
                 onClick={() => handleNavigationClick(item.target)}
                 aria-current={active ? "location" : undefined}
-                className={`whitespace-nowrap rounded-full px-5 py-3 text-[14px] font-medium transition-all duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-500 motion-reduce:transition-none ${
+                className={`whitespace-nowrap rounded-full px-5 py-3 text-[14px] font-medium transition-all duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-green motion-reduce:transition-none ${
                   active
-                    ? "bg-[#0c1f33] text-white shadow-sm"
+                    ? "bg-brand-green-dark text-[#FFFFFF] shadow-sm"
                     : `${mutedColor} hover:bg-black/5`
                 }`}
               >
@@ -224,7 +208,7 @@ export default function Header() {
           <Link
             href="#appointment"
             onClick={closeMenu}
-            className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-full bg-white px-4 text-[12px] font-semibold text-[#17201f] shadow-[0_5px_20px_rgba(0,0,0,0.10)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#f3faff] hover:shadow-[0_8px_24px_rgba(0,0,0,0.16)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sky-500 motion-reduce:transition-none sm:min-h-[54px] sm:px-7 sm:text-sm"
+            className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-full bg-white px-4 text-[12px] font-semibold text-[#17201f] shadow-[0_5px_20px_rgba(0,0,0,0.10)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-brand-green-soft hover:shadow-[0_8px_24px_rgba(0,0,0,0.16)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-green motion-reduce:transition-none sm:min-h-[54px] sm:px-7 sm:text-sm"
           >
             <svg
               aria-hidden="true"
@@ -251,7 +235,7 @@ export default function Header() {
             aria-expanded={menuOpen}
             aria-controls="mobile-navigation"
             onClick={() => setMenuOpen((open) => !open)}
-            className={`inline-flex h-[46px] w-[46px] items-center justify-center rounded-full border shadow-[0_5px_20px_rgba(0,0,0,0.10)] backdrop-blur-xl transition-colors duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-500 motion-reduce:transition-none lg:hidden ${
+            className={`inline-flex h-[46px] w-[46px] items-center justify-center rounded-full border shadow-[0_5px_20px_rgba(0,0,0,0.10)] backdrop-blur-xl transition-colors duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-green motion-reduce:transition-none lg:hidden ${
               lightBackground
                 ? "border-none bg-[#FFFFFF]/75 text-[#17201f] hover:bg-[#FFFFFF]"
                 : "border-none bg-[#FFFFFF]/[0.16] text-[#FFFFFF] hover:bg-[#FFFFFF]/25"
@@ -313,7 +297,7 @@ export default function Header() {
                     handleNavigationClick(item.target);
                     closeMenu();
                   }}
-                  className={`rounded-xl px-4 py-3 text-sm font-medium transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-400 motion-reduce:transition-none ${
+                  className={`rounded-xl px-4 py-3 text-sm font-medium transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-green motion-reduce:transition-none ${
                     active
                       ? "bg-[#FFFFFF] text-[#17201f]"
                       : "text-[#FFFFFF] hover:bg-[#FFFFFF]/10"

@@ -87,10 +87,10 @@ export default function Footer() {
         <div className="col-span-2 lg:col-span-1">
           <Link
             href="/#inicio"
-            aria-label="Idea Odont - Início"
-            className="inline-block text-[34px] font-light tracking-[-0.06em] sm:text-[40px]"
+            aria-label="Idea  - Início"
+            className="inline-block text-[34px] font-light tracking-[-0.06em] sm:text-[40px] text-[#08bde5]"
           >
-            Idea<span className="text-[#08bde5]">Odont</span>
+            Idea
             <sup className="ml-1 text-[11px] font-semibold">®</sup>
           </Link>
 
