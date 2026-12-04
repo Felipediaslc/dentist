@@ -29,8 +29,8 @@ export default function Hero() {
         className="absolute inset-0 -z-10 bg-[linear-gradient(180deg,rgba(10,18,17,0.7)_0%,rgba(10,18,17,0.6)_55%,rgba(10,18,17,0.15)_100%)] sm:hidden"
       />
 
-      <div className="relative z-10 mx-auto flex min-h-full w-full max-w-[1600px] items-stretch px-6 pt-28 pb-32 max-sm:[@media(max-height:700px)]:pt-24 max-sm:[@media(max-height:700px)]:pb-8 sm:px-12 sm:pt-32 sm:pb-12 lg:pt-[min(20svh,192px)] lg:pb-[min(9svh,86px)] xl:px-24 min-[1700px]:max-w-none! min-[1700px]:px-[6.25vw]! min-[1700px]:pt-[20svh]! min-[1700px]:pb-[9svh]!">
-        <div className="flex w-full max-w-[720px] flex-col max-sm:items-center max-sm:justify-center max-sm:[@media(max-height:700px)]:justify-start max-sm:text-center min-[1700px]:max-w-[39vw]!">
+      <div className="relative z-10 mx-auto flex min-h-full w-full max-w-[1600px] items-stretch px-6 pt-24  min-[360px]:pt-48! pb-10 sm:px-12 sm:pt-32 sm:pb-12 lg:pt-[min(20svh,192px)] lg:pb-[min(9svh,86px)] xl:px-24 min-[1700px]:max-w-none! min-[1700px]:px-[6.25vw]! min-[1700px]:pt-[20svh]! min-[1700px]:pb-[9svh]!">
+        <div className="flex w-full max-w-[720px] flex-col max-sm:items-center max-sm:justify-start max-sm:text-center min-[1700px]:max-w-[39vw]!">
           <div className="max-sm:w-full">
             <p className="mb-6 font-heading text-[13px] max-[360px]:text-[11px] max-[360px]:tracking-[0.14em] font-semibold uppercase tracking-[0.2em] text-white [text-shadow:0_1px_12px_rgba(0,0,0,0.5)] sm:mb-8 sm:text-xs sm:tracking-[0.22em] lg:text-sm min-[1700px]:mb-[2.2vw]! min-[1700px]:text-[0.911vw]!">
               Seu sorriso,
@@ -39,7 +39,7 @@ export default function Hero() {
 
             <h1
               id="hero-title"
-              className="w-full max-sm:mx-auto max-w-[290px] max-sm:[@media(max-height:700px)]:max-w-[170px] sm:max-w-[clamp(260px,28vw,540px)]"
+              className="w-full max-sm:mx-auto max-w-[clamp(170px,34svh,290px)] sm:max-w-[clamp(260px,28vw,540px)]"
             >
               <Image
                 src="/images/logo-vertical.png"
@@ -53,7 +53,7 @@ export default function Hero() {
           </div>
 
           <div className="mt-0 max-sm:w-full">
-            <p className="mt-6 max-sm:[@media(max-height:700px)]:mt-4 max-w-[620px] text-pretty max-sm:text-balance text-[16px] max-sm:[@media(max-height:700px)]:text-[13px] font-normal leading-[1.8] tracking-normal text-white [text-shadow:0_1px_14px_rgba(0,0,0,0.55)] sm:mt-8 sm:text-base lg:mt-[42px] lg:text-[16px] lg:leading-[1.8] min-[1700px]:mt-[3vw]! min-[1700px]:max-w-[36.46vw]! min-[1700px]:text-[1.172vw]!">
+            <p className="mt-[clamp(16px,2.6svh,24px)] max-w-[620px] text-pretty max-sm:text-balance text-[length:clamp(13px,2.3svh,16px)] font-normal leading-[1.8] tracking-normal text-white [text-shadow:0_1px_14px_rgba(0,0,0,0.55)] sm:mt-8 sm:text-base lg:mt-[42px] lg:text-[16px] lg:leading-[1.8] min-[1700px]:mt-[3vw]! min-[1700px]:max-w-[36.46vw]! min-[1700px]:text-[1.172vw]!">
               <span className="sm:block">
                 Experimente um cuidado odontológico pensado para você.
               </span>{" "}
@@ -65,7 +65,7 @@ export default function Hero() {
 
             <Link
               href="#appointment"
-              className="group mt-8 max-sm:[@media(max-height:700px)]:mt-6 inline-flex min-h-[64px] w-full max-w-[380px] items-center justify-center gap-5 rounded-full bg-white px-8 text-[16px] font-semibold text-[#17201f] shadow-[0_8px_30px_rgba(0,0,0,0.12)] transition-all duration-300 hover:-translate-y-1 hover:bg-brand-green-soft hover:shadow-[0_14px_36px_rgba(0,0,0,0.20)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-green motion-reduce:transition-none sm:mt-8 sm:min-h-[60px] sm:w-auto sm:min-w-[250px] sm:text-[15px] min-[1700px]:mt-[2.5vw]! min-[1700px]:min-h-[3.906vw]! min-[1700px]:min-w-[16.28vw]! min-[1700px]:gap-[1.302vw]! min-[1700px]:px-[2.083vw]! min-[1700px]:text-[0.977vw]!"
+              className="group mt-[clamp(24px,3.2svh,32px)] inline-flex min-h-[clamp(52px,7svh,60px)] w-full max-w-[380px] items-center justify-center gap-5 rounded-full bg-white px-8 text-[16px] font-semibold text-[#17201f] shadow-[0_8px_30px_rgba(0,0,0,0.12)] transition-all duration-300 hover:-translate-y-1 hover:bg-brand-green-soft hover:shadow-[0_14px_36px_rgba(0,0,0,0.20)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-green motion-reduce:transition-none sm:mt-8 sm:min-h-[60px] sm:w-auto sm:min-w-[250px] sm:text-[15px] min-[1700px]:mt-[2.5vw]! min-[1700px]:min-h-[3.906vw]! min-[1700px]:min-w-[16.28vw]! min-[1700px]:gap-[1.302vw]! min-[1700px]:px-[2.083vw]! min-[1700px]:text-[0.977vw]!"
             >
               Agendar consulta
               <svg
