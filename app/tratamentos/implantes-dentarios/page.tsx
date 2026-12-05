@@ -4,9 +4,9 @@ import type { Metadata } from "next";
 import type { ReactNode } from "react";
 
 export const metadata: Metadata = {
-  title: "Implantes Dentários",
+  title: "Implantes Dentários | Maria Fernanda Sá",
   description:
-    "Recupere a função, a segurança e a naturalidade do seu sorriso com implantes dentários planejados de forma personalizada na Idea Odont.",
+    "Recupere a função, a segurança e a naturalidade do seu sorriso com implantes dentários planejados de forma personalizada na Maria Fernanda Sá — Odontologia.",
 };
 
 function ShieldIcon() {
@@ -87,13 +87,13 @@ const steps: { number: string; title: string; icon: ReactNode }[] = [
 
 export default function ImplantesDentariosPage() {
   return (
-    <main className="mx-auto w-full max-w-[1920px] overflow-x-clip bg-white text-[#183044]">
+    <main className="mx-auto w-full max-w-[1920px] overflow-x-clip bg-[#FFFFFFFF] text-brand-green-deep">
 
       {/* HERO */}
       <section
         aria-labelledby="implantes-title"
         data-header-theme="dark"
-        className="relative isolate flex min-h-[590px] items-center overflow-hidden bg-[#042a38] sm:min-h-[650px] lg:min-h-[min(760px,88svh)]"
+        className="relative isolate flex min-h-[590px] items-center overflow-hidden bg-brand-green-deep sm:min-h-[650px] lg:min-h-[min(760px,88svh)]"
       >
         <Image
           src="/images/hero-implante.png"
@@ -104,14 +104,14 @@ export default function ImplantesDentariosPage() {
           className="absolute inset-0 -z-20 object-cover object-[70%_center]"
         />
 
-        {/* Overlay: vertical no mobile (texto ocupa a largura toda), horizontal a partir do sm */}
-        <div className="absolute inset-0 -z-10 bg-linear-to-b from-[#032b39]/85 via-[#032b39]/70 to-[#032b39]/60 sm:bg-linear-to-r sm:from-[#032b39]/90 sm:via-[#032b39]/55 sm:to-[#032b39]/10" />
+        {/* Overlay: vertical no mobile, horizontal a partir do sm */}
+        <div className="absolute inset-0 -z-10 bg-linear-to-b from-brand-green-deep/85 via-brand-green-deep/70 to-brand-green-deep/60 sm:bg-linear-to-r sm:from-brand-green-deep/90 sm:via-brand-green-deep/55 sm:to-brand-green-deep/10" />
 
         <div className="mx-auto w-full max-w-7xl px-6 py-28 sm:px-8 sm:py-28 lg:px-12 lg:py-32">
           <div className="max-w-[620px] xl:max-w-[760px]">
-            <p className="flex items-center gap-4 text-xs font-semibold uppercase tracking-[0.22em] text-[#29c7e8] sm:text-sm">
+            <p className="flex items-center gap-4 text-xs font-semibold uppercase tracking-[0.22em] text-brand-teal sm:text-sm">
               Implantes Dentários
-              <span className="h-px w-14 bg-[#29c7e8]" />
+              <span className="h-px w-14 bg-brand-teal" />
             </p>
 
             <h1
@@ -119,12 +119,12 @@ export default function ImplantesDentariosPage() {
               className="font-heading mt-6 text-balance text-[2rem] font-semibold leading-[1.05] tracking-tight text-white min-[400px]:text-4xl sm:text-5xl lg:text-6xl xl:text-7xl"
             >
               Recupere seu sorriso.
-              <span className="block text-[#22c5e8]">
+              <span className="block text-brand-green-light">
                 Recupere sua confiança.
               </span>
             </h1>
 
-            <p className="mt-6 max-w-[490px] text-base leading-relaxed text-[#FFFFFF]/90 sm:text-lg">
+            <p className="mt-6 max-w-[490px] text-base leading-relaxed text-white/90 sm:text-lg">
               Os implantes dentários ajudam a recuperar a função e a estética
               do sorriso, trazendo mais segurança, conforto e naturalidade
               para o seu dia a dia.
@@ -132,7 +132,7 @@ export default function ImplantesDentariosPage() {
 
             <Link
               href="/#agendamentos"
-              className="mt-8 inline-flex min-h-12 w-full items-center justify-center gap-3 rounded-full bg-[#20c3e8] px-5 text-center text-sm font-semibold text-[#062536] transition-colors duration-300 hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#20c3e8] sm:w-auto sm:px-7"
+              className="mt-8 inline-flex min-h-12 w-full items-center justify-center gap-3 rounded-full bg-brand-green px-5 text-center text-sm font-semibold text-white transition-colors duration-300 hover:bg-brand-green-dark focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-green-light sm:w-auto sm:px-7"
             >
               <svg viewBox="0 0 24 24" className="size-5 shrink-0" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
                 <rect x="3" y="5" width="18" height="16" rx="2" />
@@ -145,7 +145,7 @@ export default function ImplantesDentariosPage() {
         </div>
       </section>
 
-      {/* APRESENTAÇÃO */}
+      
       <section
         aria-labelledby="conheca-implantes-title"
         data-header-theme="light"
@@ -162,14 +162,14 @@ export default function ImplantesDentariosPage() {
         </div>
 
         <div className="mx-auto w-full max-w-2xl lg:max-w-none lg:pl-2">
-          <p className="flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#168DA6] sm:text-sm">
+          <p className="flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.18em] text-brand-teal  sm:text-sm">
             Conheça o tratamento
-            <span className="h-px w-12 bg-[#168DA6]" />
+            <span className="h-px w-12 bg-brand-teal" />
           </p>
 
           <h2
             id="conheca-implantes-title"
-            className="font-heading mt-4 text-3xl font-semibold leading-[1.12] tracking-tight text-[#183044] sm:text-4xl"
+            className="font-heading mt-4 text-3xl font-semibold leading-[1.12] tracking-tight text-[#000000] sm:text-4xl"
           >
             Tecnologia e cuidado para
             <span className="block">reconstruir seu sorriso.</span>
@@ -190,9 +190,9 @@ export default function ImplantesDentariosPage() {
         data-header-theme="light"
         className="px-6 pb-14 sm:px-8 lg:px-12 lg:pb-20"
       >
-        <div className="mx-auto grid max-w-7xl grid-cols-2 overflow-hidden rounded-[24px] bg-[#123747] px-4 py-7 sm:px-7 lg:grid-cols-[1.25fr_repeat(4,1fr)] lg:items-center lg:px-6 lg:py-7">
+        <div className="mx-auto grid max-w-7xl grid-cols-2 overflow-hidden rounded-[24px] bg-brand-green-deep px-4 py-7 sm:px-7 lg:grid-cols-[1.25fr_repeat(4,1fr)] lg:items-center lg:px-6 lg:py-7">
           <div className="col-span-2 flex flex-col justify-center pb-6 lg:col-span-1 lg:pb-0 lg:pr-6">
-            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#45C5D8] sm:text-sm">
+            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-brand-teal sm:text-sm">
               Benefícios
             </p>
 
@@ -207,15 +207,15 @@ export default function ImplantesDentariosPage() {
           {benefits.map((benefit, index) => (
             <div
               key={benefit.title}
-              className={`flex min-h-[116px] flex-col items-center justify-center border-t border-[#52717B] px-2 py-5 text-center lg:border-l lg:border-t-0 lg:px-3 ${
+              className={`flex min-h-[116px] flex-col items-center justify-center border-t border-brand-teal px-2 py-5 text-center lg:border-l lg:border-t-0 lg:px-3 ${
                 index % 2 === 0 ? "border-r lg:border-r-0" : ""
               }`}
             >
-              <div className="size-12 text-[#45C5D8] sm:size-14">
+              <div className="size-12 text-brand-teal sm:size-14">
                 {benefit.icon}
               </div>
 
-              <p className="mt-3 max-w-[145px] text-sm leading-snug text-white xl:text-base">
+              <p className="mt-3 max-w-[145px] text-sm leading-snug text-[#FFFFFF] xl:text-base">
                 {benefit.title}
               </p>
             </div>
@@ -231,14 +231,14 @@ export default function ImplantesDentariosPage() {
       >
         <div className="grid gap-10 lg:grid-cols-[1.05fr_2fr] lg:items-center lg:gap-12">
           <div>
-            <p className="flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#168DA6] sm:text-sm">
+            <p className="flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.18em] text-brand-teal sm:text-sm">
               Como funciona
-              <span className="h-px w-12 bg-[#168DA6]" />
+              <span className="h-px w-12 bg-brand-teal" />
             </p>
 
             <h2
               id="processo-implantes-title"
-              className="font-heading mt-4 text-3xl font-semibold leading-[1.12] tracking-tight text-[#183044] sm:text-4xl"
+              className="font-heading mt-4 text-3xl font-semibold leading-[1.12] tracking-tight text-brand-green-deep sm:text-4xl"
             >
               Um planejamento cuidadoso em cada etapa.
             </h2>
@@ -256,15 +256,15 @@ export default function ImplantesDentariosPage() {
                 key={step.number}
                 className="relative flex flex-col items-center text-center"
               >
-                <span className="flex size-8 items-center justify-center rounded-full bg-[#168DA6] text-sm font-semibold text-white">
+                <span className="flex size-8 items-center justify-center rounded-full bg-brand-teal text-sm font-semibold text-[#FFFFFF]">
                   {step.number}
                 </span>
 
-                <div className="mt-3 size-12 text-[#168DA6] sm:size-14">
+                <div className="mt-3 size-12 text-brand-green sm:size-14">
                   {step.icon}
                 </div>
 
-                <p className="mt-3 max-w-[145px] text-sm leading-snug text-[#183044] sm:text-base">
+                <p className="mt-3 max-w-[145px] text-sm leading-snug text-brand-teal sm:text-base">
                   {step.title}
                 </p>
 

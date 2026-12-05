@@ -96,17 +96,17 @@ export default function TratamentosPage() {
     <section
       id="tratamentos"
       data-header-theme="light"
-      className="overflow-x-clip bg-gradient-to-b from-white via-[#f6f9fc] to-white text-[#0c1f33]"
+      className="overflow-x-clip bg-gradient-to-b from-[#FFFFFFFF] via-brand-green-soft to-[#FFFFFFFF] text-brand-green-deep"
     >
       <section
         aria-labelledby="tratamentos-title"
         className="mx-auto max-w-6xl scroll-mt-8 px-6 pt-24 pb-14 sm:pt-28 sm:pb-16 lg:pt-32 lg:pb-20"
       >
         <div className="mb-10 text-center sm:mb-12">
-          <p className="flex items-center justify-center gap-4 text-xs font-medium uppercase tracking-[0.25em] text-[#0c1f33]">
-            <span className="h-0.5 w-10 bg-[#0a6fa8]" />
-            Idea 
-            <span className="h-0.5 w-10 bg-[#0a6fa8]" />
+          <p className="flex items-center justify-center gap-4 text-xs font-medium uppercase tracking-[0.25em] text-brand-green-dark">
+            <span className="h-0.5 w-10 bg-brand-green" />
+            Cuidado odontológico personalizado
+            <span className="h-0.5 w-10 bg-brand-teal" />
           </p>
 
           <h2
@@ -114,10 +114,10 @@ export default function TratamentosPage() {
             className="font-heading mt-5 text-3xl font-semibold tracking-tight sm:text-4xl lg:text-5xl"
           >
             Nossos{" "}
-            <span className="text-[#12b5e5]">Tratamentos</span>
+            <span className="text-brand-green">Tratamentos</span>
           </h2>
 
-          <p className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-[#4a5d70] sm:text-base">
+          <p className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-[#52616A] sm:text-base">
             Oferecemos cuidados odontológicos modernos e personalizados,
             com foco na sua saúde, estética e bem-estar.
           </p>
@@ -131,17 +131,17 @@ export default function TratamentosPage() {
               <li key={treatment.title} className="group/card">
                 <Link
                   href={treatment.href}
-                  className="block h-full rounded-3xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#12b5e5]"
+                  className="block h-full rounded-3xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-green"
                 >
                   <article
                     className="
                       flex h-full flex-col overflow-hidden rounded-3xl
-                      bg-white
-                      shadow-[0_8px_30px_-10px_rgba(12,31,51,0.18)]
-                      ring-1 ring-[#0c1f33]/5
+                      bg-[#FFFFFFFF]
+                      shadow-[0_8px_30px_-10px_rgba(4,94,87,0.14)]
+                      ring-1 ring-brand-green-dark/10
                       transition-[transform,box-shadow] duration-300 ease-out
                       group-hover/card:-translate-y-2
-                      group-hover/card:shadow-[0_18px_40px_-12px_rgba(12,31,51,0.30)]
+                      group-hover/card:shadow-[0_18px_40px_-12px_rgba(4,94,87,0.22)]
                     "
                   >
                     <div className="relative h-44 w-full overflow-hidden">
@@ -158,8 +158,8 @@ export default function TratamentosPage() {
                       />
                     </div>
 
-                    <div className="relative -mt-4 flex flex-1 flex-col rounded-t-3xl bg-white px-5 pb-6 pt-6">
-                      <span className="text-[#12b5e5]">
+                    <div className="relative -mt-4 flex flex-1 flex-col rounded-t-3xl bg-[#FFFFFFFF] px-5 pb-6 pt-6">
+                      <span className="text-brand-teal">
                         <Icon className="size-9" />
                       </span>
 
@@ -167,7 +167,7 @@ export default function TratamentosPage() {
                         {treatment.title}
                       </h2>
 
-                      <p className="mt-2 text-sm leading-relaxed text-[#4a5d70]">
+                      <p className="mt-2 text-sm leading-relaxed text-[#52616A]">
                         {treatment.description}
                       </p>
                     </div>

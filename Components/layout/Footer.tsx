@@ -1,4 +1,5 @@
 
+import Image from "next/image";
 import Link from "next/link";
 
 const navigation = [
@@ -63,7 +64,7 @@ function ArrowIcon() {
       strokeLinecap="round"
       strokeLinejoin="round"
       aria-hidden="true"
-      className="size-4 shrink-0"
+      className="size-4 shrink-0 text-brand-teal"
     >
       <path d="M5 12h14M12 5l7 7-7 7" />
     </svg>
@@ -72,35 +73,40 @@ function ArrowIcon() {
 
 export default function Footer() {
   return (
-    <footer className="relative overflow-hidden bg-[#080b0e] text-white">
+    <footer className="relative overflow-hidden bg-[#080B0E] text-white">
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -right-40 -top-40 size-[520px] rounded-full border border-[#08bde5]/15"
+        className="pointer-events-none absolute -right-40 -top-40 size-[520px] rounded-full border border-brand-green/15"
       />
 
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -right-28 -top-28 size-[360px] rounded-full border border-[#08bde5]/20"
+        className="pointer-events-none absolute -right-28 -top-28 size-[360px] rounded-full border border-brand-green/20"
       />
 
       <div className="relative mx-auto grid w-full max-w-[1800px] grid-cols-2 gap-x-6 gap-y-12 px-5 pt-28 pb-14 sm:gap-12 sm:px-8 sm:py-16 lg:grid-cols-[1.2fr_0.65fr_1.35fr] lg:gap-12 lg:px-[5%] lg:py-20">
         <div className="col-span-2 lg:col-span-1">
           <Link
             href="/#inicio"
-            aria-label="Idea  - Início"
-            className="inline-block text-[34px] font-light tracking-[-0.06em] sm:text-[40px] text-[#08bde5]"
+            aria-label="Maria Fernanda Sá — Início"
+            className="inline-block transition-opacity hover:opacity-80"
           >
-            Idea
-            <sup className="ml-1 text-[11px] font-semibold">®</sup>
+            <Image
+              src="/images/logo_Horizontal.png"
+              alt="Maria Fernanda Sá — Odontologia"
+              width={420}
+              height={120}
+              className="h-auto w-[240px] object-contain sm:w-[280px] lg:w-[300px]"
+            />
           </Link>
 
-          <p className="mt-5 max-w-[340px] text-[15px] leading-relaxed text-white/65 sm:text-base">
+          <p className="mt-5 max-w-[340px] text-[15px] leading-relaxed text-[#FFFFFF]/65 sm:text-base">
             Seu sorriso em boas mãos,
             <br />
             com cuidado em cada detalhe.
           </p>
 
-          {/* Substituir pelos perfis reais quando disponíveis */}
+          
           <div className="mt-7 flex gap-3">
             {[
               { label: "Instagram", icon: <InstagramIcon /> },
@@ -111,7 +117,7 @@ export default function Footer() {
                 key={social.label}
                 href="#"
                 aria-label={social.label}
-                className="flex size-11 items-center justify-center rounded-full border border-white/25 text-white/80 transition-colors hover:border-[#08bde5] hover:text-[#08bde5]"
+                className="flex size-11 items-center justify-center rounded-full border border-brand-teal text-brand-teal transition-colors hover:border-brand-green hover:text-brand-green-light"
               >
                 {social.icon}
               </a>
@@ -124,7 +130,7 @@ export default function Footer() {
             Navegação
           </h3>
 
-          <span className="mt-3 block h-[3px] w-16 rounded-full bg-[#08bde5]" />
+          <span className="mt-3 block h-[3px] w-16 rounded-full bg-brand-green" />
 
           <nav aria-label="Navegação do rodapé" className="mt-6">
             <ul className="space-y-3">
@@ -132,7 +138,7 @@ export default function Footer() {
                 <li key={item.label}>
                   <Link
                     href={item.href}
-                    className="text-[15px] text-white/70 transition-colors hover:text-[#08bde5]"
+                    className="text-[15px] text-[#FFFFFF]/70 transition-colors hover:text-brand-green-light"
                   >
                     {item.label}
                   </Link>
@@ -147,34 +153,34 @@ export default function Footer() {
             Contato
           </h3>
 
-          <span className="mt-3 block h-[3px] w-16 rounded-full bg-[#08bde5]" />
+          <span className="mt-3 block h-[3px] w-16 rounded-full bg-brand-green" />
 
-          <div className="mt-6 space-y-5 text-[15px] text-white/70">
+          <div className="mt-6 space-y-5 text-[15px] text-[#FFFFFF]/70">
             <Link
               href="/#agendamentos"
-              className="flex items-center gap-3 transition-colors hover:text-[#08bde5] sm:gap-4"
+              className="flex items-center gap-3 transition-colors hover:text-brand-green-light sm:gap-4"
             >
               <ArrowIcon />
               <span>Agende sua consulta</span>
             </Link>
 
             <p className="flex items-start gap-3 sm:gap-4">
-              <span className="text-[#08bde5]">●</span>
+              <span className="text-brand-green-light">●</span>
               <span>Entre em contato com nossa equipe.</span>
             </p>
           </div>
         </div>
       </div>
 
-      <div className="relative border-t border-white/15">
-        <div className="mx-auto flex w-full max-w-[1800px] flex-col gap-4 px-5 py-6 text-[13px] text-white/55 sm:px-8 lg:flex-row lg:items-center lg:justify-between lg:px-[5%]">
+      <div className="relative border-t border-brand-teal">
+        <div className="mx-auto flex w-full max-w-[1800px] flex-col gap-4 px-5 py-6 text-[13px] text-[#FFFFFF]/55 sm:px-8 lg:flex-row lg:items-center lg:justify-between lg:px-[5%]">
           <p>
-            © 2026 Idea Odont. Todos os direitos reservados.
+            © 2026 Maria Fernanda Sá — Odontologia. Todos os direitos reservados.
           </p>
 
           <p>
             Desenvolvido por{" "}
-            <span className="font-medium text-[#08bde5]">
+            <span className="font-medium text-brand-green-light">
               DiasCode
             </span>
           </p>

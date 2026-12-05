@@ -248,7 +248,7 @@ export default function About() {
             <div className="max-w-[560px] lg:max-w-[min(46vw,883px)]">
               <div className="mb-5 flex items-center gap-4 min-[1700px]:mb-[1.302vw]! min-[1700px]:gap-[1.042vw]!">
                 <Line />
-                <span className="text-[11px] font-medium uppercase tracking-[0.28em] text-white/90 min-[1700px]:text-[0.716vw]!">
+                <span className="text-[11px] font-medium uppercase tracking-[0.28em] text-[#FFFFFF]/90 min-[1700px]:text-[0.716vw]!">
                   Sobre nós
                 </span>
               </div>
@@ -261,9 +261,9 @@ export default function About() {
                 <span className="text-brand-teal">.</span>
               </h2>
 
-              <p className="mt-5 max-w-[430px] text-[15px] leading-[1.55] text-white/85 sm:text-[16px] lg:max-w-[clamp(360px,34vw,653px)] lg:text-[clamp(16px,1.08vw,21px)] min-[1700px]:mt-[1.563vw]!">
+              <p className="mt-5 max-w-[430px] text-[15px] leading-[1.55] text-[#FFFFFF]/85 sm:text-[16px] lg:max-w-[clamp(360px,34vw,653px)] lg:text-[clamp(16px,1.08vw,21px)] min-[1700px]:mt-[1.563vw]!">
                 Na Maria Fernanda Odontologia, acreditamos que um sorriso saudável vai muito
-                além da estética. É sobre autoestima, bem&#8209;estar e
+                além da estética. É sobre autoestima, bem&#08BDAA;estar e
                 qualidade de vida.
               </p>
 
@@ -311,8 +311,8 @@ export default function About() {
 
             <div className="relative aspect-[1.35/1] overflow-hidden rounded-[22px] shadow-sm min-[1700px]:rounded-[1.432vw]!">
               <Image
-                src="/images/about-dentist.jpg"
-                alt="Dentista realizando atendimento"
+                src="/images/atendente.png"
+                alt="Atendente da clínica"
                 fill
                 sizes="(max-width: 1024px) 90vw, 42vw"
                 className="object-cover object-center"

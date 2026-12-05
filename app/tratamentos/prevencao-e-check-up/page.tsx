@@ -4,9 +4,9 @@ import type { Metadata } from "next";
 import type { SVGProps } from "react";
 
 export const metadata: Metadata = {
-  title: "Prevenção e Check-up",
+  title: "Prevenção e Check-up | Maria Fernanda Sá",
   description:
-    "Cuide da sua saúde bucal com avaliações odontológicas preventivas, acompanhamento profissional e orientações personalizadas na Idea Odont.",
+    "Cuide da sua saúde bucal com avaliações odontológicas preventivas, acompanhamento profissional e orientações personalizadas na Maria Fernanda Sá.",
 };
 
 type IconName =
@@ -147,11 +147,11 @@ const steps = [
 
 export default function PrevencaoPage() {
   return (
-    <main className="mx-auto w-full max-w-[1920px] overflow-x-clip bg-white text-[#0c1f33]">
+    <main className="mx-auto w-full max-w-[1920px] overflow-x-clip bg-white text-brand-green-deep">
       <section
         aria-labelledby="prevencao-title"
         data-header-theme="dark"
-        className="relative isolate flex min-h-[600px] items-center overflow-hidden bg-[#041d2b] sm:min-h-[660px] lg:min-h-[min(760px,90svh)]"
+        className="relative isolate flex min-h-[600px] items-center overflow-hidden bg-brand-green-deep sm:min-h-[660px] lg:min-h-[min(760px,90svh)]"
       >
         <Image
           src="/images/prevencao-checkup-hero.jpg"
@@ -162,13 +162,13 @@ export default function PrevencaoPage() {
           className="absolute inset-0 -z-20 object-cover object-[62%_center]"
         />
 
-        <div className="absolute inset-0 -z-10 bg-[#041d2b]/60 lg:bg-transparent lg:bg-linear-to-r lg:from-[#041d2b] lg:via-[#041d2b]/65 lg:to-transparent" />
+        <div className="absolute inset-0 -z-10 bg-brand-green-deep/60 lg:bg-transparent lg:bg-linear-to-r lg:from-brand-green-deep lg:via-brand-green-deep/65 lg:to-transparent" />
 
         <div className="mx-auto w-full max-w-7xl px-6 py-24 sm:px-8 lg:px-12">
           <div className="max-w-2xl">
-            <p className="flex items-center gap-4 text-xs font-semibold uppercase tracking-[0.22em] text-[#36c9ed]">
+            <p className="flex items-center gap-4 text-xs font-semibold uppercase tracking-[0.22em] text-brand-teal">
               Prevenção e Check-up
-              <span className="h-px w-12 bg-[#36c9ed]" />
+              <span className="h-px w-12 bg-brand-teal" />
             </p>
 
             <h1
@@ -176,7 +176,7 @@ export default function PrevencaoPage() {
               className="font-heading mt-6 text-4xl font-semibold leading-[1.05] tracking-tight text-white sm:text-5xl lg:text-6xl xl:text-7xl"
             >
               Cuidar hoje é
-              <span className="block text-[#27c4e9]">
+              <span className="block text-brand-green-light">
                 sorrir sempre.
               </span>
             </h1>
@@ -189,7 +189,7 @@ export default function PrevencaoPage() {
 
             <Link
               href="/#agendamento"
-              className="mt-8 inline-flex min-h-12 items-center justify-center rounded-full bg-[#20c3e8] px-7 text-sm font-semibold text-[#062536] transition-colors hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#20c3e8]"
+              className="mt-8 inline-flex min-h-12 items-center justify-center rounded-full bg-brand-green px-7 text-sm font-semibold text-white transition-colors hover:bg-white hover:text-brand-green-deep focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-green-light"
             >
               Agende seu check-up
               <span aria-hidden="true" className="ml-3 text-lg">
@@ -201,13 +201,13 @@ export default function PrevencaoPage() {
       </section>
 
       <section
-       data-header-theme="light"
+        data-header-theme="light"
         aria-labelledby="conheca-title"
         className="mx-auto grid max-w-7xl items-center gap-8 px-6 py-10 sm:px-8 lg:grid-cols-2 lg:gap-10 lg:px-12 lg:py-12"
       >
         <div className="relative aspect-[1.65] w-full overflow-hidden rounded-2xl">
           <Image
-            src="/images/Exame Odontológico em Clínica Moderna.png"
+            src="/images/exame-dentist.png"
             alt="Dentista realizando avaliação odontológica em uma paciente"
             fill
             sizes="(min-width: 1280px) 572px, (min-width: 1024px) 45vw, 100vw"
@@ -216,9 +216,9 @@ export default function PrevencaoPage() {
         </div>
 
         <div>
-          <p className="flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.2em] text-[#078bb8]">
+          <p className="flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.2em] text-brand-teal">
             Conheça o tratamento
-            <span className="h-px w-10 bg-[#12acd5]" />
+            <span className="h-px w-10 bg-brand-teal" />
           </p>
 
           <h2
@@ -231,7 +231,7 @@ export default function PrevencaoPage() {
             </span>
           </h2>
 
-          <div className="mt-4 space-y-3 text-[15px] leading-relaxed text-[#536477] sm:text-base">
+          <div className="mt-4 space-y-3 text-[15px] leading-relaxed text-[#52616A] sm:text-base">
             <p>
               O check-up odontológico permite avaliar a saúde bucal de
               forma completa, identificar possíveis problemas e tratá-los
@@ -249,15 +249,15 @@ export default function PrevencaoPage() {
       </section>
 
       <section
-       data-header-theme="light"
+        data-header-theme="light"
         aria-labelledby="beneficios-title"
         className="px-6 pb-8 sm:px-8 lg:px-12"
       >
-        <div className="mx-auto grid max-w-7xl gap-6 rounded-3xl bg-[#eaf7fb] p-5 sm:p-8 lg:grid-cols-[1.1fr_3fr] lg:items-center lg:gap-5 lg:px-7 lg:py-7">
+        <div className="mx-auto grid max-w-7xl gap-6 rounded-3xl bg-brand-green-soft p-5 sm:p-8 lg:grid-cols-[1.1fr_3fr] lg:items-center lg:gap-5 lg:px-7 lg:py-7">
           <div>
-            <p className="flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.2em] text-[#078bb8]">
+            <p className="flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.2em] text-brand-teal">
               Benefícios
-              <span className="h-px w-10 bg-[#12acd5]" />
+              <span className="h-px w-10 bg-brand-teal" />
             </p>
 
             <h2
@@ -274,15 +274,15 @@ export default function PrevencaoPage() {
               <article
                 key={benefit.title}
                 className={`flex flex-col items-center justify-start px-3 text-center ${
-                  index > 0 ? "lg:border-l lg:border-[#a9cbd6]" : ""
+                  index > 0 ? "lg:border-l lg:border-[#D5E3E0]" : ""
                 }`}
               >
                 <LineIcon
                   name={benefit.icon}
-                  className="size-11 text-[#0789a9] sm:size-12"
+                  className="size-11 text-brand-teal sm:size-12"
                 />
 
-                <h3 className="mt-3 max-w-[180px] text-sm font-medium leading-snug text-[#263b50] sm:text-base lg:text-sm xl:text-base">
+                <h3 className="mt-3 max-w-[180px] text-sm font-medium leading-snug text-brand-green-deep sm:text-base lg:text-sm xl:text-base">
                   {benefit.title}
                 </h3>
               </article>
@@ -296,9 +296,9 @@ export default function PrevencaoPage() {
         className="mx-auto grid max-w-7xl items-center gap-10 px-6 py-12 sm:px-8 lg:grid-cols-[1.1fr_2fr] lg:gap-12 lg:px-12 lg:py-16"
       >
         <div>
-          <p className="flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.2em] text-[#078bb8]">
+          <p className="flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.2em] text-brand-teal">
             Como funciona
-            <span className="h-px w-10 bg-[#12acd5]" />
+            <span className="h-px w-10 bg-brand-teal" />
           </p>
 
           <h2
@@ -308,7 +308,7 @@ export default function PrevencaoPage() {
             Um atendimento completo e personalizado.
           </h2>
 
-          <p className="mt-4 text-sm leading-relaxed text-[#536477] sm:text-base">
+          <p className="mt-4 text-sm leading-relaxed text-[#52616A] sm:text-base">
             Durante o check-up, realizamos uma avaliação detalhada,
             com limpeza, orientação personalizada e, se necessário,
             exames complementares.
@@ -321,16 +321,16 @@ export default function PrevencaoPage() {
               key={step.number}
               className="flex flex-col items-center text-center"
             >
-              <span className="inline-flex size-8 items-center justify-center rounded-full bg-[#0789a9] text-xs font-semibold text-white">
+              <span className="inline-flex size-8 items-center justify-center rounded-full bg-brand-teal text-xs font-semibold text-white">
                 {step.number}
               </span>
 
               <LineIcon
                 name={step.icon}
-                className="mt-3 size-12 text-[#087b99] sm:size-14"
+                className="mt-3 size-12 text-brand-teal sm:size-14"
               />
 
-              <h3 className="mt-3 max-w-[150px] text-sm font-medium leading-snug text-[#263b50] sm:text-base">
+              <h3 className="mt-3 max-w-[150px] text-sm font-medium leading-snug text-brand-green-deep sm:text-base">
                 {step.title}
               </h3>
             </article>

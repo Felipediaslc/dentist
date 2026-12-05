@@ -4,9 +4,9 @@ import type { Metadata } from "next";
 import type { ReactNode } from "react";
 
 export const metadata: Metadata = {
-  title: "Odontologia Estética",
+  title: "Odontologia Estética | Maria Fernanda Sá",
   description:
-    "Valorize a beleza natural do seu sorriso com tratamentos odontológicos estéticos personalizados na Idea Odont.",
+    "Valorize a beleza natural do seu sorriso com tratamentos odontológicos estéticos personalizados na Maria Fernanda Sá.",
 };
 
 function DiamondIcon() {
@@ -87,11 +87,11 @@ const steps: { number: string; title: string; icon: ReactNode }[] = [
 
 export default function OdontologiaEsteticaPage() {
   return (
-    <main className="mx-auto w-full max-w-[1920px] overflow-x-clip bg-[#FFFFFF] text-[#102b50]">
+    <main className="mx-auto w-full max-w-[1920px] overflow-x-clip bg-white text-brand-green-deep">
       <section
         aria-labelledby="estetica-title"
         data-header-theme="dark"
-        className="relative isolate flex min-h-[650px] items-center overflow-hidden bg-[#042a38] sm:min-h-[720px] lg:min-h-[min(900px,100svh)]"
+        className="relative isolate flex min-h-[650px] items-center overflow-hidden bg-brand-green-deep sm:min-h-[720px] lg:min-h-[min(900px,100svh)]"
       >
         <Image
           src="/images/hero-estetico.png"
@@ -102,13 +102,13 @@ export default function OdontologiaEsteticaPage() {
           className="absolute inset-0 -z-20 object-cover object-[50%_0%]"
         />
 
-        <div className="absolute inset-0 -z-10 bg-linear-to-r from-[#032b39]/90 via-[#032b39]/70 to-[#032b39]/40 lg:via-[#032b39]/50 lg:to-[#032b39]/0" />
+        <div className="absolute inset-0 -z-10 bg-linear-to-r from-brand-green-deep/90 via-brand-green-deep/70 to-brand-green-deep/40 lg:via-brand-green-deep/50 lg:to-brand-green-deep/0" />
 
         <div className="mx-auto w-full max-w-7xl px-6 py-28 sm:px-8 sm:py-28 lg:px-12 lg:py-32">
           <div className="max-w-[620px]">
-            <p className="flex items-center gap-4 text-xs font-semibold uppercase tracking-[0.22em] text-[#29c7e8] sm:text-sm">
+            <p className="flex items-center gap-4 text-xs font-semibold uppercase tracking-[0.22em] text-brand-teal  sm:text-sm">
               Odontologia Estética
-              <span className="h-px w-14 bg-[#29c7e8]" />
+              <span className="h-px w-14 bg-brand-teal" />
             </p>
 
             <h1
@@ -116,7 +116,7 @@ export default function OdontologiaEsteticaPage() {
               className="font-heading mt-6 text-4xl font-semibold leading-[1.05] tracking-tight text-white sm:text-5xl lg:text-6xl xl:text-7xl"
             >
               Um sorriso ainda
-              <span className="block text-[#22c5e8]">mais bonito.</span>
+              <span className="block text-brand-green-light">mais bonito.</span>
             </h1>
 
             <p className="mt-6 max-w-[490px] text-base leading-relaxed text-white/90 sm:text-lg">
@@ -126,7 +126,7 @@ export default function OdontologiaEsteticaPage() {
 
             <Link
               href="/#agendamentos"
-              className="mt-8 inline-flex min-h-12 items-center justify-center gap-3 rounded-full bg-[#20c3e8] px-7 text-sm font-semibold text-[#062536] transition-colors duration-300 hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#20c3e8]"
+              className="mt-8 inline-flex min-h-12 items-center justify-center gap-3 rounded-full bg-brand-green px-7 text-sm font-semibold text-white transition-colors duration-300 hover:bg-white hover:text-brand-green-deep focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-green-light"
             >
               <svg viewBox="0 0 24 24" className="size-5" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
                 <rect x="3" y="5" width="18" height="16" rx="2" />
@@ -154,20 +154,20 @@ export default function OdontologiaEsteticaPage() {
         </div>
 
         <div className="lg:pl-2">
-          <p className="flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#0798bd] sm:text-sm">
+          <p className="flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.18em] text-brand-teal sm:text-sm">
             Conheça o tratamento
-            <span className="h-px w-12 bg-[#31bddb]" />
+            <span className="h-px w-12 bg-brand-teal" />
           </p>
 
           <h2
             id="conheca-estetica-title"
-            className="font-heading mt-4 text-3xl font-semibold leading-[1.12] tracking-tight text-[#102b50] sm:text-4xl"
+            className="font-heading mt-4 text-3xl font-semibold leading-[1.12] tracking-tight text-brand-green-deep sm:text-4xl"
           >
             Estética que valoriza
             <span className="block">o que há de melhor em você.</span>
           </h2>
 
-          <p className="mt-5 text-[15px] leading-relaxed text-[#34465e] sm:text-base">
+          <p className="mt-5 text-[15px] leading-relaxed text-[#52616A] sm:text-base">
             A odontologia estética reúne técnicas avançadas para melhorar a
             aparência do seu sorriso, corrigindo imperfeições, clareando dentes
             e harmonizando o sorriso de forma natural.
@@ -179,15 +179,15 @@ export default function OdontologiaEsteticaPage() {
         aria-labelledby="beneficios-estetica-title"
         className="px-6 pb-14 sm:px-8 lg:px-12 lg:pb-20"
       >
-        <div className="mx-auto grid max-w-7xl grid-cols-2 overflow-hidden rounded-[24px] bg-[#042a38] px-5 py-7 sm:px-7 lg:grid-cols-[1.25fr_repeat(4,1fr)] lg:items-center lg:px-6 lg:py-7">
+        <div className="mx-auto grid max-w-7xl grid-cols-2 overflow-hidden rounded-[24px] bg-brand-green-deep px-5 py-7 sm:px-7 lg:grid-cols-[1.25fr_repeat(4,1fr)] lg:items-center lg:px-6 lg:py-7">
           <div className="col-span-2 flex flex-col justify-center pb-6 lg:col-span-1 lg:pb-0 lg:pr-6">
-            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#0798bd] sm:text-sm">
+            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-brand-teal sm:text-sm">
               Benefícios
             </p>
 
             <h2
               id="beneficios-estetica-title"
-              className="font-heading mt-3 max-w-[260px] text-2xl font-semibold leading-tight text-[#FFFFFF] sm:text-3xl"
+              className="font-heading mt-3 max-w-[260px] text-2xl font-semibold leading-tight text-white sm:text-3xl"
             >
               Mais confiança em cada sorriso.
             </h2>
@@ -196,11 +196,11 @@ export default function OdontologiaEsteticaPage() {
           {benefits.map((benefit, index) => (
             <div
               key={benefit.title}
-              className={`flex min-h-[116px] flex-col items-center justify-center border-[#a9cbd5] px-3 py-5 text-center lg:border-l ${
+              className={`flex min-h-[116px] flex-col items-center justify-center border-white/20 px-3 py-5 text-center lg:border-l ${
                 index % 2 === 1 ? "border-l" : ""
               }`}
             >
-              <div className="size-12 text-[#0798bd] sm:size-14">
+              <div className="size-12 text-brand-teal sm:size-14">
                 {benefit.icon}
               </div>
 
@@ -218,19 +218,19 @@ export default function OdontologiaEsteticaPage() {
       >
         <div className="grid gap-10 lg:grid-cols-[1.05fr_2fr] lg:items-center lg:gap-12">
           <div>
-            <p className="flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#0798bd] sm:text-sm">
+            <p className="flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.18em] text-brand-teal sm:text-sm">
               Como funciona
-              <span className="h-px w-12 bg-[#31bddb]" />
+              <span className="h-px w-12 bg-brand-teal" />
             </p>
 
             <h2
               id="processo-estetica-title"
-              className="font-heading mt-4 text-3xl font-semibold leading-[1.12] tracking-tight text-[#102b50] sm:text-4xl"
+              className="font-heading mt-4 text-3xl font-semibold leading-[1.12] tracking-tight text-brand-green-deep sm:text-4xl"
             >
               Um processo simples para grandes mudanças.
             </h2>
 
-            <p className="mt-5 max-w-md text-[15px] leading-relaxed text-[#34465e] sm:text-base">
+            <p className="mt-5 max-w-md text-[15px] leading-relaxed text-[#52616A] sm:text-base">
               O tratamento é personalizado de acordo com suas necessidades e
               objetivos, com planejamento cuidadoso em cada etapa.
             </p>
@@ -242,22 +242,22 @@ export default function OdontologiaEsteticaPage() {
                 key={step.number}
                 className="relative flex flex-col items-center text-center"
               >
-                <span className="flex size-8 items-center justify-center rounded-full bg-[#078eae] text-sm font-semibold text-white">
+                <span className="flex size-8 items-center justify-center rounded-full bg-brand-teal text-sm font-semibold text-[#FFFFFF]">
                   {step.number}
                 </span>
 
-                <div className="mt-3 size-12 text-[#078eae] sm:size-14">
+                <div className="mt-3 size-12 text-brand-teal sm:size-14">
                   {step.icon}
                 </div>
 
-                <p className="mt-3 max-w-[145px] text-sm leading-snug text-[#102b50] sm:text-base">
+                <p className="mt-3 max-w-[145px] text-sm leading-snug text-brand-teal sm:text-base">
                   {step.title}
                 </p>
 
                 {index < steps.length - 1 && (
                   <span
                     aria-hidden="true"
-                    className="absolute right-[-13px] top-[58px] hidden text-2xl font-light text-[#102b50] sm:block"
+                    className="absolute right-[-13px] top-[58px] hidden text-2xl font-light text-brand-teal sm:block"
                   >
                     ›
                   </span>

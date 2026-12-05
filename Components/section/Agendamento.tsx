@@ -42,7 +42,7 @@ export default function Agendamento() {
       <div className="mx-auto flex w-full max-w-[1800px] flex-1 flex-col justify-center px-7 py-16 sm:px-8 sm:py-20 lg:max-w-[1696px] lg:px-12 lg:py-[clamp(24px,8vh,80px)]">
         <div className="w-full max-w-[680px] sm:ml-48 sm:w-auto lg:ml-[18vw] lg:max-w-[720px] min-[1700px]:max-w-[47vw]!">
           <div className="mb-5 flex items-center gap-3 lg:mb-[clamp(10px,2.2vh,24px)] lg:gap-4 min-[1700px]:mb-[1.56vw]! min-[1700px]:gap-[1.04vw]!">
-            <span className="h-[3px] w-10 rounded-full bg-[#08c2e6] lg:w-[clamp(40px,4.5vw,68px)] min-[1700px]:h-[0.2vw]! min-[1700px]:w-[4.43vw]!" />
+            <span className="h-[3px] w-10 rounded-full bg-brand-green lg:w-[clamp(40px,4.5vw,68px)] min-[1700px]:h-[0.2vw]! min-[1700px]:w-[4.43vw]!" />
 
             <span className="text-[11px] font-bold tracking-[0.22em] text-white lg:text-[clamp(11px,1.8vh,12px)] min-[1700px]:text-[0.78vw]!">
               AGENDAMENTO
@@ -66,7 +66,7 @@ export default function Agendamento() {
           <Link
             href="#contato"
 
-            className="group motion-reduce:transition-none mt-6 inline-flex min-h-11 items-center justify-center gap-2.5 rounded-full bg-white px-5 text-[13px] font-semibold text-[#171717] transition-all duration-300 hover:bg-[#08c2e6] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white sm:text-sm lg:mt-[clamp(12px,3vh,28px)] lg:min-h-[clamp(38px,6.6vh,52px)] lg:px-6 lg:text-[clamp(13px,2.1vh,15px)] min-[1700px]:mt-[1.8vw]! min-[1700px]:min-h-[3.4vw]! min-[1700px]:gap-[0.65vw]! min-[1700px]:px-[1.56vw]! min-[1700px]:text-[0.98vw]!"
+            className="group motion-reduce:transition-none mt-6 inline-flex min-h-11 items-center justify-center gap-2.5 rounded-full bg-white px-5 text-[13px] font-semibold text-[#171717] transition-all duration-300 hover:bg-brand-green hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white sm:text-sm lg:mt-[clamp(12px,3vh,28px)] lg:min-h-[clamp(38px,6.6vh,52px)] lg:px-6 lg:text-[clamp(13px,2.1vh,15px)] min-[1700px]:mt-[1.8vw]! min-[1700px]:min-h-[3.4vw]! min-[1700px]:gap-[0.65vw]! min-[1700px]:px-[1.56vw]! min-[1700px]:text-[0.98vw]!"
           >
             Agendar Consulta
             <ArrowIcon />

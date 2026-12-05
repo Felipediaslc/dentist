@@ -3,7 +3,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Ortodontia | Idea Odont",
+  title: "Ortodontia | Maria Fernanda Sá",
   description:
     "Cuide do alinhamento dos dentes com tratamentos ortodônticos planejados para o seu sorriso.",
 };
@@ -140,13 +140,13 @@ function HeartIcon() {
 
 export default function OrtodontiaPage() {
   return (
-    <main className="w-full overflow-hidden bg-white text-[#183044]">
+    <main className="w-full overflow-hidden bg-[#FFFFFF] text-brand-green-deep">
       {/* HERO */}
       <section
         id="inicio"
         data-nav-section="inicio"
         data-header-theme="dark"
-        className="relative flex min-h-[650px] items-center overflow-hidden bg-[#062f40] lg:min-h-[min(780px,100svh)]"
+        className="relative flex min-h-[650px] items-center overflow-hidden bg-brand-green-deep lg:min-h-[min(780px,100svh)]"
       >
         <Image
           src="/images/ortondotia-hero.png"
@@ -157,20 +157,22 @@ export default function OrtodontiaPage() {
           className="object-cover object-[62%_center]"
         />
 
-        <div className="absolute inset-0 bg-gradient-to-r from-[#052d3d] via-[#052d3d]/90 to-[#052d3d]/5" />
+        <div className="absolute inset-0 bg-gradient-to-r from-brand-green-deep via-brand-green-deep/90 to-brand-green-deep/5" />
 
         <div className="relative z-10 mx-auto w-full max-w-[1600px] px-6 py-32 sm:px-10 lg:px-16">
           <div className="max-w-[560px]">
             <div className="mb-5 flex items-center gap-4">
-              <span className="text-xs font-semibold tracking-[0.22em] text-[#42c5d8]">
+              <span className="text-xs font-semibold tracking-[0.22em] text-brand-teal">
                 ORTODONTIA
               </span>
-              <span className="h-px w-12 bg-[#42c5d8]" />
+              <span className="h-px w-12 bg-brand-teal" />
             </div>
 
             <h1 className="text-[clamp(2.5rem,5vw,5rem)] font-medium leading-[1.04] tracking-[-0.045em] text-white">
               Um sorriso alinhado.
-              <span className="block text-[#42c5d8]">Mais confiança</span>
+              <span className="block text-brand-green-light">
+                Mais confiança
+              </span>
               para você.
             </h1>
 
@@ -181,7 +183,7 @@ export default function OrtodontiaPage() {
 
             <Link
               href="#agendamentos"
-              className="mt-8 inline-flex min-h-12 items-center gap-4 rounded-full bg-[#42c5d8] px-7 text-sm font-semibold text-[#082f40] transition-colors hover:bg-white"
+              className="mt-8 inline-flex min-h-12 items-center gap-4 rounded-full bg-brand-green px-7 text-sm font-semibold text-white transition-colors hover:bg-brand-green-dark focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-green-light"
             >
               Agende seu atendimento
               <span aria-hidden="true" className="text-xl">
@@ -195,11 +197,11 @@ export default function OrtodontiaPage() {
       {/* BENEFÍCIOS */}
       <section
         aria-labelledby="beneficios-title"
-        className="bg-[#063747] text-white"
+        className="bg-brand-green-deep text-white"
       >
         <div className="mx-auto grid w-full max-w-[1600px] gap-8 px-6 py-12 sm:px-10 lg:grid-cols-[1.15fr_2.85fr] lg:items-center lg:px-16 lg:py-10">
           <div>
-            <span className="text-xs font-semibold tracking-[0.2em] text-[#42c5d8]">
+            <span className="text-xs font-semibold tracking-[0.2em] text-brand-teal">
               BENEFÍCIOS DA ORTODONTIA
             </span>
             <h2
@@ -216,20 +218,20 @@ export default function OrtodontiaPage() {
                 key={benefit.number}
                 className={`${
                   index > 0
-                    ? "border-t border-white/20 pt-6 sm:border-l sm:border-t-0 sm:pt-0 sm:pl-7 lg:pl-10"
+                    ? "border-t border-brand-teal pt-6 sm:border-l sm:border-t-0 sm:pt-0 sm:pl-7 lg:pl-10"
                     : ""
                 }`}
               >
-                <div className="mb-3 text-[#42c5d8]">
+                <div className="mb-3 text-brand-teal">
                   {benefit.icon === "tooth" && <ToothIcon />}
                   {benefit.icon === "smile" && <SmileIcon />}
                   {benefit.icon === "heart" && <HeartIcon />}
                 </div>
 
-                <h3 className="text-base font-semibold text-white">
+                <h3 className="text-base font-semibold text-[#FFFFFF]">
                   {benefit.title}
                 </h3>
-                <p className="mt-2 max-w-[290px] text-sm leading-5 text-white/75">
+                <p className="mt-2 max-w-[290px] text-sm leading-5 text-[#FFFFFF]/75">
                   {benefit.description}
                 </p>
               </article>
@@ -238,16 +240,17 @@ export default function OrtodontiaPage() {
         </div>
       </section>
 
+      {/* TRATAMENTOS */}
       <section
         id="tratamentos"
         data-nav-section="tratamentos"
         data-header-theme="light"
         aria-labelledby="treatments-title"
-        className="bg-[#FFFFFF] py-20 sm:py-24 lg:py-28"
+        className="bg-white py-20 sm:py-24 lg:py-28"
       >
         <div className="mx-auto grid w-full max-w-[1600px] gap-10 px-6 sm:px-10 lg:grid-cols-[0.95fr_2.7fr] lg:items-center lg:px-16">
           <div>
-            <span className="text-xs font-semibold tracking-[0.2em] text-[#168da6]">
+            <span className="text-xs font-semibold tracking-[0.2em] text-brand-teal">
               POSSIBILIDADES DE TRATAMENTO
             </span>
 
@@ -258,7 +261,7 @@ export default function OrtodontiaPage() {
               Diferentes caminhos para cuidar do seu sorriso.
             </h2>
 
-            <p className="mt-5 max-w-[380px] text-base leading-7 text-[#52616a]">
+            <p className="mt-5 max-w-[380px] text-base leading-7 text-[#52616A]">
               Conheça algumas opções ortodônticas. A indicação depende da
               avaliação profissional.
             </p>
@@ -268,9 +271,9 @@ export default function OrtodontiaPage() {
             {treatments.map((treatment) => (
               <article
                 key={treatment.number}
-                className="group overflow-hidden rounded-[22px] bg-white shadow-[0_5px_24px_rgba(24,48,68,0.07)] transition-transform duration-300 hover:-translate-y-1"
+                className="group overflow-hidden rounded-[22px] bg-[#FFFFFF] shadow-[0_5px_24px_rgba(4,94,87,0.07)] transition-transform duration-300 hover:-translate-y-1"
               >
-                <div className="relative aspect-[2/1] overflow-hidden bg-[#e9eeef]">
+                <div className="relative aspect-[2/1] overflow-hidden bg-brand-teal">
                   <Image
                     src={treatment.image}
                     alt={treatment.alt}
@@ -281,15 +284,15 @@ export default function OrtodontiaPage() {
                 </div>
 
                 <div className="p-5 sm:p-6">
-                  <span className="text-sm font-semibold text-[#168da6]">
+                  <span className="text-sm font-semibold text-brand-teal">
                     {treatment.number}
                   </span>
 
-                  <h3 className="mt-1 text-lg font-semibold leading-snug text-[#183044]">
+                  <h3 className="mt-1 text-lg font-semibold leading-snug text-brand-green-deep">
                     {treatment.title}
                   </h3>
 
-                  <p className="mt-3 text-sm leading-6 text-[#52616a]">
+                  <p className="mt-3 text-sm leading-6 text-[#52616A]">
                     {treatment.description}
                   </p>
                 </div>
@@ -299,58 +302,58 @@ export default function OrtodontiaPage() {
         </div>
       </section>
 
-        {/* JORNADA DO TRATAMENTO */}
-     <section
-  aria-labelledby="journey-title"
-  className="bg-[#FFFFFF] px-6 py-20 sm:px-10 sm:py-24 lg:px-16 lg:py-28"
->
-  <div className="mx-auto w-full max-w-[1600px]">
-    <div className="max-w-[650px]">
-      <span className="text-xs font-semibold tracking-[0.22em] text-[#168da6]">
-        SUA JORNADA
-      </span>
-
-      <h2
-        id="journey-title"
-        className="mt-4 text-3xl font-medium leading-[1.15] tracking-[-0.04em] text-[#183044] sm:text-4xl lg:text-5xl"
+      
+      <section
+        aria-labelledby="journey-title"
+        className="bg-white px-6 py-20 sm:px-10 sm:py-24 lg:px-16 lg:py-28"
       >
-        Um cuidado que acompanha cada etapa.
-      </h2>
+        <div className="mx-auto w-full max-w-[1600px]">
+          <div className="max-w-[650px]">
+            <span className="text-xs font-semibold tracking-[0.22em] text-brand-teal">
+              SUA JORNADA
+            </span>
 
-      <p className="mt-5 max-w-[540px] text-base leading-7 text-[#52616a]">
-        Do primeiro contato ao acompanhamento, cada fase é planejada
-        para oferecer segurança e evolução ao seu tratamento.
-      </p>
-    </div>
+            <h2
+              id="journey-title"
+              className="mt-4 text-3xl font-medium leading-[1.15] tracking-[-0.04em] text-brand-green-deep sm:text-4xl lg:text-5xl"
+            >
+              Um cuidado que acompanha cada etapa.
+            </h2>
 
-    <div className="mt-16 grid gap-11 sm:grid-cols-2 lg:mt-24 lg:grid-cols-4 lg:gap-8">
-      {steps.map((step, index) => (
-        <article
-          key={step.number}
-          className="relative border-t border-[#cbd5d7] pt-7"
-        >
-          <span className="absolute -top-[5px] left-0 h-[10px] w-[10px] rounded-full bg-[#168da6]" />
+            <p className="mt-5 max-w-[540px] text-base leading-7 text-[#52616A]">
+              Do primeiro contato ao acompanhamento, cada fase é planejada
+              para oferecer segurança e evolução ao seu tratamento.
+            </p>
+          </div>
 
-          <span className="text-sm font-semibold tracking-[0.14em] text-[#168da6]">
-            ETAPA {step.number}
-          </span>
+          <div className="mt-16 grid gap-11 sm:grid-cols-2 lg:mt-24 lg:grid-cols-4 lg:gap-8">
+            {steps.map((step, index) => (
+              <article
+                key={step.number}
+                className="relative border-t border-[#D5E3E0] pt-7"
+              >
+                <span className="absolute -top-[5px] left-0 h-[10px] w-[10px] rounded-full bg-brand-teal" />
 
-          <h3 className="mt-6 text-[21px] font-semibold leading-snug tracking-[-0.02em] text-[#183044] sm:text-[22px]">
-            {step.title}
-          </h3>
+                <span className="text-sm font-semibold tracking-[0.14em] text-brand-green-dark">
+                  ETAPA {step.number}
+                </span>
 
-          <p className="mt-3 max-w-[290px] text-[15px] leading-[1.8] text-[#52616a]">
-            {step.description}
-          </p>
+                <h3 className="mt-6 text-[21px] font-semibold leading-snug tracking-[-0.02em] text-brand-green-deep sm:text-[22px]">
+                  {step.title}
+                </h3>
 
-          {index !== steps.length - 1 && (
-            <span className="absolute right-0 top-[-5px] hidden h-[10px] w-[10px] rounded-full bg-[#cbd5d7] lg:block" />
-          )}
-        </article>
-      ))}
-    </div>
-  </div>
-</section>
+                <p className="mt-3 max-w-[290px] text-[15px] leading-[1.8] text-[#52616A]">
+                  {step.description}
+                </p>
+
+                {index !== steps.length - 1 && (
+                  <span className="absolute right-0 top-[-5px] hidden h-[10px] w-[10px] rounded-full bg-[#D5E3E0] lg:block" />
+                )}
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
 
       {/* AGENDAMENTO */}
       <section
@@ -360,7 +363,7 @@ export default function OrtodontiaPage() {
         aria-labelledby="booking-title"
         className="px-4 pb-20 sm:px-8 sm:pb-24 lg:px-10"
       >
-        <div className="relative mx-auto grid max-w-[1800px] overflow-hidden rounded-[28px] bg-[#063747] text-white lg:min-h-[430px] lg:grid-cols-[0.85fr_1.15fr]">
+        <div className="relative mx-auto grid max-w-[1800px] overflow-hidden rounded-[28px] bg-brand-green-deep text-white lg:min-h-[430px] lg:grid-cols-[0.85fr_1.15fr]">
           <div className="relative min-h-[280px] lg:min-h-[430px]">
             <Image
               src="/images/Sorriso-agendament.png"
@@ -369,11 +372,11 @@ export default function OrtodontiaPage() {
               sizes="(max-width: 1023px) 100vw, 45vw"
               className="object-cover object-[left_center]"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#063747]/30 to-transparent lg:bg-gradient-to-r lg:from-transparent lg:to-[#063747]" />
+            <div className="absolute inset-0 bg-gradient-to-t from-brand-green-deep/30 to-transparent lg:bg-gradient-to-r lg:from-transparent lg:to-brand-green-deep" />
           </div>
 
           <div className="relative flex flex-col justify-center px-7 py-12 sm:px-12 lg:px-16 xl:px-20">
-            <span className="text-xs font-semibold tracking-[0.22em] text-[#42c5d8]">
+            <span className="text-xs font-semibold tracking-[0.22em] text-brand-teal">
               SEU PRÓXIMO PASSO
             </span>
 
@@ -392,7 +395,7 @@ export default function OrtodontiaPage() {
 
             <Link
               href="/#agendamentos"
-              className="mt-8 inline-flex min-h-12 w-fit items-center gap-4 rounded-full bg-[#42c5d8] px-7 text-sm font-semibold text-[#063747] transition-all duration-300 hover:-translate-y-1 hover:bg-white"
+              className="mt-8 inline-flex min-h-12 w-fit items-center gap-4 rounded-full bg-brand-green px-7 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-brand-green-dark focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-green-light"
             >
               Agende sua consulta
               <span aria-hidden="true" className="text-xl">
@@ -400,7 +403,7 @@ export default function OrtodontiaPage() {
               </span>
             </Link>
 
-            <div className="mt-10 flex flex-wrap gap-x-8 gap-y-4 text-xs text-white/65">
+            <div className="mt-10 flex flex-wrap gap-x-8 gap-y-4 text-xs text-brand-teal">
               <span>Atendimento especializado</span>
               <span>Tecnologia e precisão</span>
               <span>Cuidado personalizado</span>
